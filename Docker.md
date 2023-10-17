@@ -33,3 +33,8 @@ docker compose rm -s webpacker
 docker compose build mampf webpacker
 docker compose up -d
 ```
+
+Remove literally everything. On Windows, you will have to use the `Clean/Purge data` button in Docker Desktop as this command will not give you the memory back immediately.
+```sh
+docker-compose down --rmi all -v --remove-orphans  # ⚠ dangerous
+```
