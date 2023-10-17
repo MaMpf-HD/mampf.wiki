@@ -1,0 +1,2 @@
+- See the **installation guide** [here](https://github.com/MaMpf-HD/mampf/blob/main/INSTALL.md). _(Maybe outsource to the wiki?)_
+- See the **testing guide** [here](https://github.com/MaMpf-HD/mampf/blob/main/TESTING.md). _(This one has not been checked for some time and might be outdated)._
