@@ -1,0 +1,35 @@
+We use Docker as virtualization engine. It allows us to share the same environments across multiple PCs and to easily scale our production system (add more workers). Docker compose is used to manage our multi-container application.
+
+
+## Services
+
+TODO, e.g. explain what the task of the individual services is.
+
+
+## Useful commands
+```sh
+docker ps  # See containers
+docker volume ls  # See volumes
+```
+
+Stop and remove all containers including volumes.
+```sh
+docker compose down --volumes  # or -v as shorthand
+```
+
+Repopulate the `public` volume without rebuilding any images.
+```sh
+docker compose rm -s nginx
+docker compose rm -s mampf
+docker compose rm -s webpacker
+docker volume remove development_public
+docker compose up -d
+```
+
+Rebuild the services `mampf` and `webpacker` which are frequently altered (compared to other services).
+```sh
+docker compose rm -s mampf
+docker compose rm -s webpacker
+docker compose build mampf webpacker
+docker compose up -d
+```
