@@ -5,7 +5,10 @@
 
 Generally, we try to follow [this workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) closely, but _without_ a separate release branch. Furthermore, we try to incorporate [semantic versioning](https://semver.org/), although this is not a high priority as users always use the latest version, so breaking changes are not a problem per se.
 
-<img alt="Git branches workflow" src="https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1263" width="600px"/>
+<img alt="Git branches workflow" src="https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1263" width="500px"/>
+
+- Use a **squash commit** to merge feature branches into `mampf-next`.
+- Use a **merge commit** to merge `mampf-next` into `main`. The latter is referred to as "release". The respective pull request (PR) is called `Continuous Release <version number, e.g. 1.8.0>`.
 
 
 ## Webhooks
@@ -15,3 +18,15 @@ Upon pushing to `main`, `mampf-next` or `experimental`, a webhook is sent out to
 ## CI/CD
 
 TODO
+
+
+## Further conventions
+- **Commit messages**: We follow [this](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) guideline. In short: Write in imperative style. Start with upper-case letter. No `.` at the end of the header line. Example: `Add feedback button`. Wrap header in 50 characters and commit body in 72 characters. Separate commit body from commit header by one empty newline.
+- Keep your PRs
+   - _cohesive / self-contained_: One PR for one well-defined "thing", e.g. for _one_ new feature (that isn't too broad and doesn't contain several "subfeatures", fixing _one_ bug etc.
+   - _minimal_: The reviewer will thank you. Also: huge PRs are more error-prone.
+   - _Tidy_ : No unnecessary noise, e.g. only change relevant files, do not intersperse with code refactoring / formatting of unrelated code.
+   - When letting somebody review your code, ask yourself: is this code really ready for the final review? Would I like to review this code?
+   - Use the "meta" values, e.g. give your PRs a label, assign it to a person etc. This helps in finding it later on.
+- Other sane Git conventions ;)
+- Conventions may be adjusted but should be documented.
