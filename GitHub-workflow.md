@@ -30,3 +30,11 @@ TODO
    - Use the "meta" values, e.g. give your PRs a label, assign it to a person etc. This helps in finding it later on.
 - Other sane Git conventions ;)
 - Conventions may be adjusted but should be documented.
+
+
+## Submodules
+
+When a submodule (in our case: `pdfcomprezzor`) was updated, we can add a commit on our side to reference the updated version as explained [here](https://stackoverflow.com/a/42175412/9655481). However, everybody working on MaMpf still has to then receive the update locally by executing:
+```sh
+git submodule update --init --recursive  # Execute once the module was already updated
+```
