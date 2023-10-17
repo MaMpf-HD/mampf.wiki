@@ -4,4 +4,4 @@ Add all the stuff here you would want to tell people who are at least "familiar"
 
 Also use this wiki for things other developers already working at MaMpf should know or may find helpful, e.g. a database schema, suggestions for a code editor, what to watch out for during development/building etc.
 
-⚠ _Note that this wiki is public and should not contain any sensitive information._
+⚠ _Note that this wiki is public and must not contain any sensitive information._
