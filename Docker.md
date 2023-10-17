@@ -17,6 +17,11 @@ Stop and remove all containers including volumes.
 docker compose down --volumes  # or -v as shorthand
 ```
 
+Get a shell to the running mampf container in local development:
+```sh
+docker exec -it $(docker ps -qf "name=development-mampf") bash
+```
+
 Repopulate the `public` volume without rebuilding any images.
 ```sh
 docker compose rm -s nginx
