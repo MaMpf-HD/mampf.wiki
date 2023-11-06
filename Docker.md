@@ -22,6 +22,13 @@ Recreate one service (stop container, delete volume and start it again). From [h
 docker compose rm -svf <service> && docker-compose up -d <service>
 ```
 
+Volume still not removed? You might have to delete it manually as described [here](https://stackoverflow.com/a/58423521/):
+```sh
+docker compose rm -sf <service>
+docker volume ls
+docker volume rm <volume>
+```
+
 Get a shell to the running mampf container in local development:
 ```sh
 docker exec -it $(docker ps -qf "name=development-mampf") bash
