@@ -13,7 +13,7 @@ Once you have successfully logged in, you might be prompted to enter a password 
 
 > Password fields cannot be imported or exported.
 
-That's why you get this "Enter password" popup.
+That's why you get this "Enter password" popup (but only once when the pgadmin Docker container is freshly initialized).
 
 ---
 
