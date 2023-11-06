@@ -43,3 +43,8 @@ Remove literally everything. On Windows, you will have to use the `Clean/Purge d
 ```sh
 docker-compose down --rmi all -v --remove-orphans  # ⚠ dangerous
 ```
+
+Copy a file from a Docker container to the host system.
+```sh
+docker cp <container-name>:/path/in/container.json /path/on/host
+```
