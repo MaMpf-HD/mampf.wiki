@@ -2,7 +2,7 @@ We use **PostgreSQL** as database.
 
 
 ## pgadmin
-For development, we set up pgadmin to ease working with the PostgreSQL database.
+The Rails console is great. But sometimes, it's easier to see database-related things in a nice UI. This is what [pgadmin](https://www.pgadmin.org/) is for. Note that changing data directly there **does not ensure any data integrity** or data validations. These rules are only enforced on a higher level which is managed by Ruby. Therefore, pgadmin is probably just useful for viewing the tables and the data inside it and to get some statistics. If you really want to, you can of course change the data in pgadmin directly (in a local dev setup!) to see the effects.
 
 Access on [`localhost:5050`](http://localhost:5050/) with these credentials:
 
