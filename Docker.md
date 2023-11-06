@@ -17,6 +17,11 @@ Stop and remove all containers including volumes.
 docker compose down --volumes  # or -v as shorthand
 ```
 
+Recreate one service (stop container, delete volume and start it again). From [here](https://stackoverflow.com/a/69422736):
+```sh
+docker compose rm -svf <service> && docker-compose up -d <service>
+```
+
 Get a shell to the running mampf container in local development:
 ```sh
 docker exec -it $(docker ps -qf "name=development-mampf") bash
