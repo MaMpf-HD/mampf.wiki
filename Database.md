@@ -13,6 +13,8 @@ Once you have successfully logged in, you might be prompted to enter a password 
 
 > Password fields cannot be imported or exported.
 
+That's why you get this "Enter password" popup.
+
 ---
 
 You can find the tables under `mampf > Schemas > public > Tables`. then, right-click on a table name and choose "View/Edit Data".
