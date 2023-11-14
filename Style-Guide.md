@@ -1,1 +1,1 @@
-MaMpf is written in Ruby on Rails. For the parts of the code are written in Ruby, we have adopted Shopify's [Ruby Style Guide](https://github.com/Shopify/ruby-style-guide#ruby-style-guide).
+MaMpf is written in Ruby on Rails. For the parts of the code are written in Ruby, we have adopted Shopify's [Ruby Style Guide](https://github.com/Shopify/ruby-style-guide#ruby-style-guide). There is one notable exception: Lines are limited to 80 characters.
