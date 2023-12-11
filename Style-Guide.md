@@ -1,1 +1,0 @@
-MaMpf is written in Ruby on Rails. We have some custom linting rules you can find in [`rubocop.yml`](https://github.com/MaMpf-HD/mampf/blob/main/.rubocop.yml).
