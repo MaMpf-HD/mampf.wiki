@@ -10,7 +10,7 @@ We use ESLint to lint `.js` and `.js.erb` files. In our CI/CD, we check for styl
 #### Use ESLint in VSCode
 1. Install the ESLint extension on the marketplace (filter for the recommended extensions we set up).
 2. Install the necessary node modules: `yarn install` (this includes the `eslint` npm package and some other related packages that are necessary).
-3. Open any `.js` or `.js.erb` file, change something (e.g. remove a semicolon) and save the file. ESLint will automatically lint it. You can also use the `Format Document´ command in the command palette.
+3. Open any `.js` or `.js.erb` file, change something (e.g. remove a semicolon) and save the file. ESLint will automatically lint it. You can also use the `Format Document` command in the command palette.
 
 Troubleshooting
 - Try to run the `ESLint: Restart ESLint Server` command.
