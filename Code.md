@@ -1,10 +1,21 @@
-## Linting
+## Linting 💫
 
-- MaMpf is written in Ruby on Rails. We have some custom linting rules you can find in [`rubocop.yml`](https://github.com/MaMpf-HD/mampf/blob/main/.rubocop.yml).
-- We have some more linters available, e.g. with recommended extensions in VSCode. TODO: refer to justfile with many commands
-- All our available linters will check for code style guideline violations in every PR.
+We have different linters in place checking for style guideline violations (also in our CI/CD pipeline for every PR). Most of the linters are directly available and ready to use if you install the [recommended extensions](https://code.visualstudio.com/docs/editor/extension-marketplace#_recommended-extensions) in the VSCode marketplace (we've set up the recommendations specifically for MaMpf).
 
-### Setup ESLint
+TODO: refer to justfile with many commands
+
+
+### Setup Rubocop (Lint Ruby)
+The backend of MaMpf is written in Ruby on Rails. Custom linting rules are defined in [`rubocop.yml`](https://github.com/MaMpf-HD/mampf/blob/main/.rubocop.yml).
+
+#### Use Rubocop in VSCode
+- Install the recommended `Ruby LSP` extension and you'll be ready to lint any `.rb` file.
+
+Troubleshooting:
+- Try to run the `Ruby LSP: Restart` command.
+- See the output of the plugin in the `Output` pane (choose "Ruby LSP" in the dropdown).
+
+### Setup ESLint (Lint JavaScript)
 We use ESLint to lint `.js` and `.js.erb` files. In our CI/CD, we check for style guideline violations, so make sure to always submit already linted code. If you don't use VSCode, you can use the [command line](https://eslint.org/docs/latest/use/getting-started#quick-start), i.e. `yarn run eslint --fix ./your-file.js`, or the respective ESLint extension/plugin in other IDEs. We provide the respective config file in the project root (`.eslintrc.js`).
 
 #### Use ESLint in VSCode
