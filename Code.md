@@ -36,3 +36,14 @@ Some overviews over the (fairly big) MaMpf code base.
 - Suggestions for Just:
    - Rails Sandbox
    - Reset the database to the prepopulated one
+
+
+
+## Testing ✅
+Currently only available on branch [pipeline/tests](https://github.com/MaMpf-HD/mampf/pull/581).
+
+In **VSCode**, you can install the recommended extensions "Ruby Test Explorer". Then go to tests and click on `Run all tests`. See the "Output" tab in VSCode for errors of the plugin. You can also go to a `_spec.rb` file and run tests from there individually.
+
+Note that in the test explorer pane, you should prefer to use `Run all tests` instead of "Run tests" for the "models". This is because with "Run all tests" only one docker container will be created while for the latter, a new docker container is created for every new `_spec.rb` file. The creation of the docker container takes quite some time, so use `Run all tests` to get faster test results (really a lot faster, like ~15min vs. ~1min).
+
+In other IDEs, use respective test extensions. From the shell you can invoke the tests using TODO (include `just` command).
