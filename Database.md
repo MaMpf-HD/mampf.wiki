@@ -17,6 +17,6 @@ That's why you get this "Enter password" popup (but only once when the pgadmin D
 
 ---
 
-You can find the tables under `mampf > Schemas > public > Tables`. Then, right-click on a table name and choose "View/Edit Data".
+You can find the tables under `mampf > Schemas > public > Tables`. Then, right-click on a table name and choose "View/Edit Data". You can also execute custom SQL queries.
 
 ![image](https://github.com/MaMpf-HD/mampf/assets/37160523/344d9a2f-7e0b-435a-aaa4-dce9d4dcd006)
