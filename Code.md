@@ -36,3 +36,12 @@ Some overviews over the (fairly big) MaMpf code base.
 - Suggestions for Just:
    - Rails Sandbox
    - Reset the database to the prepopulated one
+
+
+
+
+## Hall of fame of "dumb Ruby bugs" 🤦‍♂️🤦 
+
+Things that would have saved some / a lot of time if I/we had known them before (as newcomer to Ruby on Rails).
+
+- Be aware of the difference between `.select` and `select!` or `.save` and `.save!`. With the exclamation mark, it's a convention that the method will modify the original argument. And the return type is different too! `.select!` returns `nil` if no changes were made. Writing `a = some_array.select! do ... end` will therefore result in behavior you have probably not intended. Use `.select` in this case instead.
