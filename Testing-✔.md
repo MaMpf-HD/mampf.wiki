@@ -12,3 +12,8 @@ In other IDEs, use respective test extensions. From the shell you can invoke the
 ## Troubleshooting
 - In VSCode, open the `Output` pane and choose `Ruby Test Explorer Log` to see the output of the extension. This is the place where you might find error messages, e.g. if no tests are shown in the test explorer.
 - One possible hickup might be a lost connection to the database. In this case, simply restart the `db` docker container in the `test` environment and it should work again.
+
+
+## Code coverage
+
+We use Codecov to track our code coverage. See the dashboard [here](https://app.codecov.io/gh/MaMpf-HD/mampf).
