@@ -17,3 +17,8 @@ In other IDEs, use respective test extensions. From the shell you can invoke the
 ## Code coverage
 
 We use Codecov to track our code coverage. See the dashboard [here](https://app.codecov.io/gh/MaMpf-HD/mampf).
+
+
+## Conventions
+
+- [RSpec style guidelines](https://rspec.rubystyle.guide/#naming) (especially for naming)
