@@ -25,14 +25,15 @@ We use Codecov to track our code coverage. See the dashboard [here](https://app.
 
 ![cypress frontend tests](https://github.com/MaMpf-HD/mampf/assets/37160523/facbe344-74fd-443f-b742-29c1a981113b)
 
-
-We use Cypress as frontend Javascript testing framework. The cypress tests can be found in the `spec/cypress/` folder. They will also run in our pipeline via GitHub Actions. To run them locally, use the following command inside the `docker/test/` folder:
+We use Cypress as frontend Javascript testing framework. The cypress tests can be found in the `spec/cypress/e2e/` folder. They will also run in our pipeline via GitHub Actions. To run them locally, use the following command inside the `docker/test/` folder:
 
 ```sh
 docker compose -f docker-compose.yml -f cypress.yml -f cypress-interactive.yml up --exit-code-from cypress
 ```
 
-If you're using WSL, make sure to have an up-to-date version `wsl --update` (the latest version includes an X11 server by means of [WSLg](https://github.com/microsoft/wslg)). After running the above command, a window should open up with the Cypress test runner UI. This window is GUI-forwarded from the Linux WSL system to your Windows system. Whenever you close this window, the Docker containers will automatically stop.
+Wait a few seconds for the Cypress test runner UI to show up (we're waiting for the MaMpf container to come online). Whenever you close this window, the Docker containers will automatically stop.
+
+If you're using WSL, make sure to have an up-to-date version `wsl --update` (the latest version includes an X11 server by means of [WSLg](https://github.com/microsoft/wslg)). After running the above command, a window should open up with the Cypress test runner UI. This window is GUI-forwarded from the Linux WSL system to your Windows system.
 
 Note that cypress shares the test database with the Rails unit tests. This shouldn't be a problem as they both clean the whole database before they execute anything. But this means, we shouldn't run cypress and unit tests at the same time.
 
