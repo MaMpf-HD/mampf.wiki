@@ -23,6 +23,9 @@ We use Codecov to track our code coverage. See the dashboard [here](https://app.
 
 ## **🌟 Cypress frontend tests**
 
+![cypress frontend tests](https://github.com/MaMpf-HD/mampf/assets/37160523/facbe344-74fd-443f-b742-29c1a981113b)
+
+
 We use Cypress as frontend Javascript testing framework. The cypress tests can be found in the `spec/cypress/` folder. They will also run in our pipeline via GitHub Actions. To run them locally, use the following command inside the `docker/test/` folder:
 
 ```sh
