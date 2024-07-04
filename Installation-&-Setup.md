@@ -25,4 +25,4 @@
 - [ ] In order to login, you need actual users in the database. We have some initial data available with users, and lectures, homework assignments etc. Preseed the database via `just docker up-reseed -d`.
 
 **To continue:**
-Get to know more about how we structure code, how to lint Ruby, JavaScript etc. files and how we work in the remaining Wiki pages. Don't hesitate to ask a team member if you're stuck; it happens to all of us.
+Get to know more about how we structure code, how to lint Ruby, JavaScript etc. files and how we work by checking out the other Wiki pages. Don't hesitate to ask a team member if you're stuck; it happens to all of us.
