@@ -31,7 +31,7 @@ Get to know more about how we structure code, how to lint Ruby, JavaScript etc. 
 
 ## Installation of `just` (command-line runner)
 
-[`just`](https://github.com/casey/just) is an amazing command liner runner that we employ to document frequently-used commands and make them available at your fingertips. To install `just`, follow these steps:
+[`just`](https://github.com/casey/just) is an amazing command line runner that we employ to document frequently-used commands and make them available at your fingertips. To install `just`, follow these steps:
 
 Do **not** install `just` via `apt` or another package manager as the version there might be outdated; and we may make use of features that require the most up-to-date version.
 
