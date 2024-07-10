@@ -35,10 +35,10 @@ Get to know more about how we structure code, how to lint Ruby, JavaScript etc. 
 
 Do **not** install `just` via `apt` or another package manager as the version there might be outdated and we might make use of feature that require the most up-to-date version.
 
-- Make sure you have a LTS-version of [Node.js](https://nodejs.org/) installed.
-- Go the directory where you cloned the mampf repository and where the `package.json` is located.
-- Run `yarn just-install` (the commands that will run can be seen in the `package.json` file).
-- Reload your current shell (e.g. close and open it again). Type `just --version` and it should give the version of `just`.
-- Finally, use `just` by executing `just` in your shell and you will see available commands with comments explaining what they do.
+- [ ] Make sure you have a LTS-version of [Node.js](https://nodejs.org/) installed.
+- [ ] Go the directory where you cloned the mampf repository and where the `package.json` is located.
+- [ ] Run `yarn just-install` (the commands that will run can be seen in the `package.json` file).
+- [ ] Reload your current shell (e.g. close and open it again). Type `just --version` and it should give the version of `just`.
+- [ ] Finally, use `just` by executing `just` in your shell and you will see available commands with comments explaining what they do.
 
 If you want to update `just` later on, run `yarn just-update`.
