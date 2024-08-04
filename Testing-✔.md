@@ -28,7 +28,7 @@ We use Codecov to track our code coverage. See the dashboard [here](https://app.
 We use Cypress as frontend Javascript testing framework. The cypress tests can be found in the `spec/cypress/e2e/` folder. They will also run in our pipeline via GitHub Actions. To run them locally, use the following command:
 
 ```sh
-just docker test
+just test cypress
 ```
 
 Wait a few seconds for the Cypress test runner UI to show up (we're waiting for the MaMpf container to come online). Whenever you close this window, the Docker containers will automatically stop.
