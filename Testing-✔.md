@@ -45,3 +45,4 @@ Note that cypress shares the test database with the Rails unit tests. This shoul
 
 - [RSpec style guidelines](https://rspec.rubystyle.guide/#naming) (especially for naming)
 - [Cypress best practices](https://docs.cypress.io/guides/references/best-practices) | [Cypress starting guide](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress) | [Cypress assertions list](https://docs.cypress.io/guides/references/assertions)
+- Cypress tips: use `it.only("...")` if you only want that test to be run
