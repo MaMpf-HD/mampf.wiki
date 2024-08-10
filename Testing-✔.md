@@ -44,4 +44,4 @@ Note that cypress shares the test database with the Rails unit tests. This shoul
 ## Test writing conventions
 
 - [RSpec style guidelines](https://rspec.rubystyle.guide/#naming) (especially for naming)
-- [Cypress best practices](https://docs.cypress.io/guides/references/best-practices) and [Cypress starting guide](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress)
+- [Cypress best practices](https://docs.cypress.io/guides/references/best-practices) | [Cypress starting guide](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress) | [Cypress assertions list](https://docs.cypress.io/guides/references/assertions)
