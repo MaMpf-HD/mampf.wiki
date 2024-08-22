@@ -8,6 +8,10 @@ Note that in the test explorer pane, you should prefer to use `Run all tests` in
 
 In other IDEs, use respective test extensions. From the shell you can invoke the tests using TODO (include `just` command).
 
+### Guidelines / tips
+
+- [RSpec style guidelines](https://rspec.rubystyle.guide/#naming) (especially for naming)
+
 ### Troubleshooting
 - In VSCode, open the `Output` pane and choose `Ruby Test Explorer Log` to see the output of the extension. This is the place where you might find error messages, e.g. if no tests are shown in the test explorer.
 - One possible hickup might be a lost connection to the database. In this case, simply restart the `db` docker container in the `test` environment and it should work again.
@@ -37,12 +41,13 @@ If you're using WSL, make sure to have an up-to-date version `wsl --update` (the
 
 Note that cypress shares the test database with the Rails unit tests. This shouldn't be a problem as they both clean the whole database before they execute anything. But this means, we shouldn't run cypress and unit tests at the same time.
 
+### Guidelines / tips
 
----
+- A must! Learn about the Cypress fundamentals [**in this interactive guide by Cypress**](https://learn.cypress.io/cypress-fundamentals).
+- [Cypress starting guide](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress)
+- [Cypress best practices](https://docs.cypress.io/guides/references/best-practices)
+- [Cypress assertions list](https://docs.cypress.io/guides/references/assertions) (for reference)
+- Please also read [this section about retriability](https://docs.cypress.io/guides/core-concepts/retry-ability#Only-queries-are-retried) to learn that you should _not_ chain of actions, e.g. `click()`. This is especially important to avoid writing flaky tests.
+- How can I wait for my XHR requests to be complete? See [the last paragraph in this section](https://docs.cypress.io/faq/questions/using-cypress-faq#How-do-I-wait-for-my-application-to-load). I.e. use `intercept()` in combination with `wait()`.
+- Use `it.only()` if you only want that test to be run. You might also want to use `it.skip()`. Also works with `describe.only()` or `describe.skip()`.
 
-
-## Test writing conventions
-
-- [RSpec style guidelines](https://rspec.rubystyle.guide/#naming) (especially for naming)
-- [Cypress best practices](https://docs.cypress.io/guides/references/best-practices) | [Cypress starting guide](https://docs.cypress.io/guides/core-concepts/introduction-to-cypress) | [Cypress assertions list](https://docs.cypress.io/guides/references/assertions)
-- Cypress tips: use `it.only("...")` if you only want that test to be run
