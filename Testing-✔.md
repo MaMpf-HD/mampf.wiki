@@ -50,4 +50,4 @@ Note that cypress shares the test database with the Rails unit tests. This shoul
 - Please also read [this section about retriability](https://docs.cypress.io/guides/core-concepts/retry-ability#Only-queries-are-retried) to learn that you should _not_ chain of actions, e.g. `click()`. This is especially important to avoid writing flaky tests.
 - How can I wait for my XHR requests to be complete? See [the last paragraph in this section](https://docs.cypress.io/faq/questions/using-cypress-faq#How-do-I-wait-for-my-application-to-load). I.e. use `intercept()` in combination with `wait()`.
 - Use `it.only()` if you only want that test to be run. You might also want to use `it.skip()`. Also works with `describe.only()` or `describe.skip()`.
-
+- [Custom commands](https://docs.cypress.io/api/cypress-api/custom-commands): Make sure to look into the [`spec/cypress/support/commands.js`](https://github.com/MaMpf-HD/mampf/blob/main/spec/cypress/support/commands.js) file where we have added many useful commands to use in your Cypress tests, e.g. `cy.getBySelector("your-selector")`, instead of having to write `cy.get("[data-cy='your-selector']")` all the time.
