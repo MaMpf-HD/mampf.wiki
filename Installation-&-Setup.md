@@ -9,6 +9,7 @@
 - [ ] Install a working Ruby environment. We recommend [rbenv](https://github.com/rbenv/rbenv). With that ruby environment, you can then install a Ruby version as described in [their Readme](https://github.com/rbenv/rbenv?tab=readme-ov-file#installing-ruby-versions).
 - [ ] Install [Bundler](https://bundler.io/) as Ruby package manager (these "packages"/libraries are called gems in Ruby).
 - [ ] Install [Node.js](https://nodejs.org/en) in one of its latest versions (LTS). You need this locally for JavaScript linting (among others). Also install [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/) as Node.js package manager.
+- [ ] Install a recent Python version (`>=3.8`). This is only needed such that the VSCode Test explorer can execute a custom Python script to initiate unit tests inside the Docker Desktop environment.
 - [ ] Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) as our containerization tool. This is crucial for developing as you don't want to have to setup the database, the mail server, mampf itself etc. manually all the time.
 
 **Then MaMpf-specific**:
