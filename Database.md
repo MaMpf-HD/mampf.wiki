@@ -20,3 +20,13 @@ That's why you get this "Enter password" popup (but only once when the pgadmin D
 You can find the tables under `mampf > Schemas > public > Tables`. Then, right-click on a table name and choose "View/Edit Data". You can also execute custom SQL queries.
 
 ![image](https://github.com/MaMpf-HD/mampf/assets/37160523/344d9a2f-7e0b-435a-aaa4-dce9d4dcd006)
+
+
+
+## Entity-relationship diagrams (ERD)
+
+Entity-relationship diagrams (ERD) have long been a very powerful tool for gaining insights and an overview of how the tables in a database are structured and associated to each other. We use [`Rails ERD`](https://voormedia.github.io/rails-erd) to create such diagrams for our codebase.
+
+```
+just utils erd
+```
