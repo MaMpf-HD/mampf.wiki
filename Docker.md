@@ -9,7 +9,7 @@ TODO, e.g. explain what the task of the individual services is.
 ## Useful commands
 
 > [!tip]
-> You probably don't need most of the commands here. Instead run `just docker` and you're good to go.
+> **You probably don't need most of the commands here. Instead run `just docker` and you're good to go.** Also see [the installation section](https://github.com/MaMpf-HD/mampf/wiki/Installation-&-Setup#installation-of-just-command-line-runner).
 
 ```sh
 docker ps  # See containers
