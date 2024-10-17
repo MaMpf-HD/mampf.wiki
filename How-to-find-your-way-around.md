@@ -14,10 +14,10 @@ MaMpf is a huge codebase built over the years. When developing a new feature, fi
 ## 💻 VSCode as editor
 Quick navigation in your editor is key. In VSCode, know at least how to do the following via shortcuts (of course subjective, but for me, this constitutes the bare minimum to be efficient). Note there are keybindings available as extensions if you're used to another editor. You can also customize all shortcuts or even assign shortcuts to commands that don't ship with a default shortcut. _In the following, shortcuts refer to the IntelliJ keybinding I'm used to. They might differ from the default ones._
 
-- Open command palette (`Ctrl + Shift + P`). Especially in the beginning, this will be your go-to command to find out about other commands.
+- **Open command palette (`Ctrl + Shift + P`)**. Especially in the beginning, this will be your go-to command to find out about other commands.
 - View the explorer, view the source control tab. Note that I can recommend the `vscode-icons` extensions to pimp up the appearance of the explorer and to better distinguish different file types.
-- Search file by name (`Ctrl + E`)
-- Open global search (`Ctrl + Shift + F`), Find in folder (`Ctrl + Shift + F` after having clicked on a folder), open file search (`Ctrl + F`)
+- **Search file by name** (`Ctrl + E`)
+- **Open global search (`Ctrl + Shift + F`)**, Find in folder (`Ctrl + Shift + F` after having clicked on a folder), open file search (`Ctrl + F`)
 - Jump to the next suggestion/error in a file (`F2`)
 - Open the in-built terminal (`Ctrl + J`, might be `Ctrl + ö`)
 - `Ctrl + click` on code to jump to definitions
@@ -28,8 +28,9 @@ Quick navigation in your editor is key. In VSCode, know at least how to do the f
 - Breadcrumbs are clickable!
 - Save file (`Ctrl + S`). This will automatically lint Ruby and JS files. For HTML files, a solution yet has to be found.
 
-These are the shortcuts I use every day. Note that you can and should customize your editor to your likings, e.g. theming, fonts, layout etc. You can also let VSCode sync your settings between computers by allow GitHub access. It will then automatically create a GitHub Gist for you where your settings are 
-stored.
+These are the shortcuts I use every day. Note that you can and should customize your editor to your likings, e.g. theming, fonts, layout etc. You can also let VSCode sync your settings between computers by allow GitHub access. It will then automatically create a GitHub Gist for you where your settings are stored.
+
+Note VSCode even has a Zen Mode.
 
 
 ### Further niceties
