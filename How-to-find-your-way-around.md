@@ -17,7 +17,7 @@ Quick navigation in your editor is key. In VSCode, know at least how to do the f
 - Open command palette (`Ctrl + Shift + P`). Especially in the beginning, this will be your go-to command to find out about other commands.
 - View the explorer, view the source control tab. Note that I can recommend the `vscode-icons` extensions to pimp up the appearance of the explorer and to better distinguish different file types.
 - Search file by name (`Ctrl + E`)
-- Open global search (`Ctrl + Shift + F`), open file search (`Ctrl + F`)
+- Open global search (`Ctrl + Shift + F`), Find in folder (`Ctrl + Shift + F` after having clicked on a folder), open file search (`Ctrl + F`)
 - Jump to the next suggestion/error in a file (`F2`)
 - Open the in-built terminal (`Ctrl + J`, might be `Ctrl + ö`)
 - `Ctrl + click` on code to jump to definitions
