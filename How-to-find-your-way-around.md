@@ -26,6 +26,7 @@ Quick navigation in your editor is key. In VSCode, know at least how to do the f
 - ... (probably a lot more that are so ingrained that I don't recall them now)
 - `Ctrl + scroll` to zoom in the editor (not activated by default, search for "Zoom" in the settings)
 - Breadcrumbs are clickable!
+- Save file (`Ctrl + S`). This will automatically lint Ruby and JS files. For HTML files, a solution yet has to be found.
 
 These are the shortcuts I use every day. Note that you can and should customize your editor to your likings, e.g. theming, fonts, layout etc. You can also let VSCode sync your settings between computers by allow GitHub access. It will then automatically create a GitHub Gist for you where your settings are 
 stored.
