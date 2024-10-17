@@ -5,6 +5,9 @@
 ## Setting up your workspace (as a dev team member)
 
 **Prerequisites**:
+
+Yes, there are quite a few tools that you need. But once you've installed them, updates are only necessary once in a while, so it's just a pain in the beginning...
+
 - [ ] Have [git](https://git-scm.com/) installed.
 - [ ] Install a working Ruby environment. We recommend [rbenv](https://github.com/rbenv/rbenv). With that ruby environment, you can then install a Ruby version as described in [their Readme](https://github.com/rbenv/rbenv?tab=readme-ov-file#installing-ruby-versions).
 - [ ] Install [Bundler](https://bundler.io/) as Ruby package manager (these "packages"/libraries are called gems in Ruby).
