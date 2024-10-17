@@ -30,13 +30,10 @@ Troubleshooting
 
 
 ## Code structure
-Some overviews over the (fairly big) MaMpf code base.
-
-- Annotation tool & Thyme player (frontend): [Thyme overview](https://github.com/MaMpf-HD/mampf/files/13063932/thyme_uebersicht.pdf)
-- Suggestions for Just:
-   - Rails Sandbox
-   - Reset the database to the prepopulated one
-
+Some overview over the (fairly big) MaMpf code base.
+- Tips on [how to find your way around](https://github.com/MaMpf-HD/mampf/wiki/How-to-find-your-way-around)
+- Annotation tool & Thyme player(frontend): [Thyme overview](https://github.com/MaMpf-HD/mampf/files/13063932/thyme_uebersicht.pdf)
+- Generate entity relationship diagrams (ERD) locally, see [here](https://github.com/MaMpf-HD/mampf/wiki/Database#entity-relationship-diagrams-erd)
 
 
 
