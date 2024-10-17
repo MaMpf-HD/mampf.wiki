@@ -7,6 +7,10 @@ TODO, e.g. explain what the task of the individual services is.
 
 
 ## Useful commands
+
+> [!tip]
+> You probably don't need most of the commands here. Instead run `just docker` and you're good to go.
+
 ```sh
 docker ps  # See containers
 docker volume ls  # See volumes
