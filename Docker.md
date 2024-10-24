@@ -1,11 +1,5 @@
 We use Docker as virtualization engine. It allows us to share the same environments across multiple PCs and to easily scale our production system (add more workers). Docker compose is used to manage our multi-container application.
 
-
-## Services
-
-TODO, e.g. explain what the task of the individual services is.
-
-
 ## Useful commands
 
 > [!tip]
