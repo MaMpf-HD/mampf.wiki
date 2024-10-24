@@ -2,7 +2,7 @@ A place to collect helpful resources we come back to fairly often when developin
 
 ## General
 - Some resources on how to "tame" the codebase and write cleaner code are collected [here](https://github.com/MaMpf-HD/mampf/issues/694), including the [Code I like series](https://dev.37signals.com/series/code-i-like/).
-- [Getting Real by basecamp](https://basecamp.com/gettingreal). Lots of nice write-ups and fun to read.
+- [Getting Real by basecamp](https://basecamp.com/gettingreal). Lots of nice write-ups about software development in general and fun to read.
 
 
 ## Code-specific
