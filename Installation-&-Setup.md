@@ -9,12 +9,12 @@ The following two guides are likely to be outdated. Instead, start with the sect
 
 **Prerequisites**:
 
-Yes, there are quite a few tools that you need. But once you've installed them, updates are only necessary once in a while, so it's just a pain in the beginning...
+Yes, there are quite a few tools that you need. But once you've installed them, updates are only necessary once in a while, so it's just a pain in the beginning. Read each bullet point to the end, then follow the commands. Proceed with every bullet point. This way you don't miss any important information.
 
 - [ ] Have [git](https://git-scm.com/) installed.
 - [ ] Install a working Ruby environment. We recommend [rbenv](https://github.com/rbenv/rbenv). With that ruby environment, you can then install a Ruby version as described in [their Readme](https://github.com/rbenv/rbenv?tab=readme-ov-file#installing-ruby-versions).
 - [ ] Install [Bundler](https://bundler.io/) as Ruby package manager (these "packages"/libraries are called gems in Ruby).
-- [ ] Install [Node.js](https://nodejs.org/en) (one of its latest versions (LTS)). [nvm](https://github.com/nvm-sh/nvm) is a popular way to manage your Node.js versions. Install it as described [here](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating) and don't forget to actually install Node.js afterwards as described [here](https://github.com/nvm-sh/nvm?tab=readme-ov-file#usage). You need Node.js locally for JavaScript linting (among others). Also install [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/) as Node.js package manager.
+- [ ] Install [Node.js](https://nodejs.org/en) (one of its latest versions (LTS)). [nvm](https://github.com/nvm-sh/nvm) is a popular way to manage your Node.js versions. Install it as described [here](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating) and don't forget to actually install Node.js afterwards as described [here](https://github.com/nvm-sh/nvm?tab=readme-ov-file#usage). Alternatively, just go to [here](https://nodejs.org/fr/download/package-manager), select linux and nvm, and it will show you the instructions. You need Node.js locally for JavaScript linting (among others). Also install [Yarn](https://classic.yarnpkg.com/lang/en/docs/install/) as Node.js package manager.
 - [ ] Install a recent [Python](https://python.org/downloads) version (`>=3.8`). This is only needed such that the VSCode Test explorer can execute a custom Python script to initiate unit tests inside the Docker Desktop environment.
 - [ ] Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) as our containerization tool. This is crucial for developing as you don't want to have to setup the database, the mail server, mampf itself etc. manually all the time.
 
