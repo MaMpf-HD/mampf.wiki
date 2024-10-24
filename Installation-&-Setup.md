@@ -22,7 +22,7 @@ Yes, there are quite a few tools that you need. But once you've installed them, 
 - [ ] Clone the MaMpf Git repo locally. If you're working on Windows, we highly recommend to use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) (with Ubuntu 24 LTS). Make sure to run `wsl --update` in Powershell. For Windows users, you may also like the [Windows Terminal](https://learn.microsoft.com/de-de/windows/terminal/install)
 - [ ] Optional: Install the [recommended workspace extensions](https://code.visualstudio.com/docs/editor/extension-marketplace#_workspace-recommended-extensions) in VSCode. We highly recommend [VSCode](https://code.visualstudio.com/) as editor. Many settings and convenience features are already pre-populated for you to ease onboarding and working with VSCode and multiple team members use it.
 - [ ] Install the Node.js packages with yarn: `yarn install`
-- [ ] Install Ruby gems: `bundle install`
+- [ ] Install Ruby gems: `bundle install`. Some gems might install using native extension. If you encounter an error during the installation of `pg`, you probably need to install `sudo apt install libpq-dev` first.
 - [ ] There are many commands that you use frequently. We make them easily accessible via the [`just`](https://github.com/casey/just) command line runner. To install it, see the [section below](#installation-of-just-command-line-runner).
 
 **To finally start MaMpf locally**:
