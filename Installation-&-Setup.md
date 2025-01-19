@@ -29,11 +29,11 @@ When new tools are installed and command are "not found", you'll probably have t
 
 **To finally start MaMpf locally**:
 - [ ] Make sure you've started Docker Desktop.
-- [ ] Run `just docker up -d` (or `just docker up-logs`).
-- [ ] Wait a bit, then access `http://localhost:3000/`. You should see the MaMpf login screen 🎉 The first time, it takes a while before all HTML files are completely rendered by Ruby on Rails. Also note that you might get an error screen showing "Migrations pending". These are database migrations. Just click on the button in the browser to perform the migrations. If this doesn't work, make sure to check the next bullet point (preseeding the database).
-- [ ] In order to login, you need actual users in the database. We have some initial data available with users, lectures, homework assignments etc. Preseed the database via `just docker up-reseed -d`.
+- [ ] Run `just docker up-reseed -d` to construct the database and fill it with some data (e.g. with users, lectures, home assignments etc.) from [here](https://github.com/MaMpf-HD/mampf-init-data).
+- [ ] If later on, you want to start the Docker containers again, use `just docker up-logs` (or `just docker up -d` if you don't want to see the logs). Inside Docker Desktop, you can also click on the containers to see the log.
+- [ ] After having preseeded the database and started the containers, access [`http://localhost:3000/`](http://localhost:3000/). You should see the MaMpf login screen 🎉 The first time, it takes a while before all HTML files are completely rendered by Ruby on Rails. Also note that you might get an error screen showing "Migrations pending". These are database migrations. Just click on the button in the browser to perform the migrations.
 
-When images are pulled, you can safely ignore the message "Pull accessed denied for mampf, repository does not exist...".
+<sub>When images are pulled after you have purged all docker images/volumes/containers, you can safely ignore the message "Pull accessed denied for mampf, repository does not exist...".</sub>
 
 **To continue:**
 Get to know more about how we structure code, how to lint Ruby, JavaScript etc. files and how we work by checking out the other Wiki pages. Don't hesitate to ask a team member if you're stuck; it happens to all of us.
