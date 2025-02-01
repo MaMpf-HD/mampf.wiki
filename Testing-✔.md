@@ -6,7 +6,7 @@ In **VSCode**, you can install the recommended extension "Ruby Test Explorer". Y
 
 Note that in the test explorer pane, you should prefer to use `Run all tests` instead of "Run tests" for the "models". This is because with "Run all tests" only one docker container will be created while for the latter, a new docker container is created for every new `_spec.rb` file. The creation of the docker container takes quite some time, so use `Run all tests` to get faster test results (really a lot faster, like ~15min vs. ~1min).
 
-In other IDEs, use respective test extensions. From the shell you can invoke the tests using TODO (include `just` command).
+In other IDEs, use respective test extensions. From the shell you can invoke the tests using `just test rspec`.
 
 ### Guidelines / tips
 
