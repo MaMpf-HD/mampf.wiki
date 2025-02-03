@@ -35,6 +35,10 @@ We use Cypress as frontend Javascript testing framework. The cypress tests can b
 just test cypress
 ```
 
+> [!tip]
+> This command will start up the test containers. At every start, the MaMpf test container will download all necessary dependencies (`bundle install && yarn install`). If you already have them, fine, the commands will notice that. But for the very first time, installing these dependencies might take a while. The cypress container will wait at max 2 minutes for the MaMpf container to come online, after that it errors out. That's why you can run `just test install-dependencies` once to make sure that all test dependencies are available.
+
+
 Wait a few seconds for the Cypress test runner UI to show up (we're waiting for the MaMpf container to come online). Whenever you close this window, the Docker containers will automatically stop.
 
 If you're using WSL, make sure to have an up-to-date version `wsl --update` (the latest version includes an X11 server by means of [WSLg](https://github.com/microsoft/wslg)). After running the above command, a window should open up with the Cypress test runner UI. This window is GUI-forwarded from the Linux WSL system to your Windows system.
