@@ -51,3 +51,29 @@ Do **not** install `just` via `apt` or another package manager as the version th
 - [ ] Finally, use `just` by executing `just` in your shell and you will see available commands with comments explaining what they do.
 
 If you want to update `just` later on, run `yarn just-update`.
+
+
+
+## After a Ruby version update
+
+A PR might update the Ruby version. For your local setup to still work, you have to make sure that your local Ruby version matches that of the `Gemfile`.
+
+```shell
+# Update rbenv to the latest version, e.g. via the rbenv-installer
+# https://github.com/rbenv/rbenv-installer?tab=readme-ov-file#rbenv-installer
+curl -fsSL https://github.com/rbenv/rbenv-installer/raw/HEAD/bin/rbenv-installer | bash
+
+# List available install options. This list should contain 3.3.8
+rbenv install -l
+
+# Install Ruby 3.3.8 locally. This will take some time.
+rbenv install 3.3.8
+
+# Use the new version. If you only want to use this version for the folder
+# where you've cloned MaMpf, use `rbenv local` instead.
+rbenv global 3.3.8
+
+# Install deps from lockfile (as usual after such a PR)
+bundle install
+
+```
