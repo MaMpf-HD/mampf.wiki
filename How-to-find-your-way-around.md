@@ -11,6 +11,7 @@ MaMpf is a huge codebase built over the years. When developing a new feature, fi
    - Due to convention over configuration, it's oftentimes helpful to search for files by name. VSCode supports fuzzy search for this, which is awesome.
 - For the sake of a better code structure, we sometimes **break Rails conventions**.
    - While we still have an `app/views/` folder right now, we want to shift to our `app/frontend/` folder. In its subfolders, we structure frontend-code topic-wise, e.g. we have a subfolder `app/frontend/feedbacks/`, which contains `.html.erb` views, `.text.erb` mailer views, but also `.js`, `.js.erb`, and `.scss` files. This makes it easy to get a more holistic view on the frontend "topics" (which are presented as unity to the user in the frontend anyways, so why not group the respective files like this directly?)
+   - For details regarding the rules about frontend folder structure, see the [Readme in `app/frontend/`](https://github.com/MaMpf-HD/mampf/tree/next/app/frontend).
    - Additionally, we may make use of something like `render template: "lectures/show/show"` such that we can place `show.html.erb` into the `app/frontend/lectures/show/` folder next to all the partials it uses. This seems more natural than having a `show/` folder with the partials, but the `show.html.erb` file outside of that folder.
 
 ## 💻 VSCode as editor
