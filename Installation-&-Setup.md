@@ -11,7 +11,7 @@ The following two guides are likely to be outdated. Instead, start with the sect
 
 Yes, there are quite a few tools that you need. But once you've installed them, updates are only necessary once in a while, so it's just a pain in the beginning. Read each bullet point to the end, then follow the commands. Proceed with every bullet point. This way you don't miss any important information.
 
-When new tools are installed and command are "not found", you'll probably have to just re-open your terminal such that new configurations are loaded. If you encounter issues like build errors, there's probably some underlying `...-dev` Linux package missing. Via a quick search on the Internet, you will probably find out which one to install.
+When new tools are installed and commands are "not found", you'll probably have to just re-open your terminal such that new configurations are loaded. If you encounter issues like build errors, there's probably some underlying `...-dev` Linux package missing. Via a quick search on the Internet, you will probably find out which one to install.
 
 - [ ] Have [git](https://git-scm.com/) installed.
 - [ ] Install a working Ruby environment. We recommend [rbenv](https://github.com/rbenv/rbenv). With that ruby environment, you can then install a Ruby version as described in [their Readme](https://github.com/rbenv/rbenv?tab=readme-ov-file#installing-ruby-versions). Make sure to install the same version as is specified at the top of our [Gemfile](https://github.com/MaMpf-HD/mampf/blob/main/Gemfile).
