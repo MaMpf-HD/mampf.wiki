@@ -2,7 +2,7 @@
 
 If this is your first contact with developing MaMpf: a warm welcome from the team and thanks for being part of it ❤ Here is how to get started. For development, we use [**Dev Containers**](https://containers.dev/):
 
-> A development container (or dev container for short) allows you to use a container as a full-featured development environment. It can be used to run an application, to separate tools, libraries, or runtimes needed for working with a codebase, and to aid in continuous integration and testing. Dev containers can be run locally or remotely, in a private or public cloud, in a variety of [supporting tools and editors](https://containers.dev/supporting).
+> A development container (or dev container for short) allows you to use a container as a full-featured development environment. It can be used to run an application, to separate tools, libraries, or runtimes needed for working with a codebase [...]. Dev containers can be run locally or remotely, in a private or public cloud, in a variety of [supporting tools and editors](https://containers.dev/supporting).
 
 The goal is to reduce annoying onboarding "setup pain". No need to install Node.js, Ruby on Rails, Postgres, (and more) manually. Instead, use a pre-configured environment that you (or the Cloud) builds by making use of Docker.
 
@@ -31,11 +31,11 @@ For the "Cloud" option, you could for example use [GitHub Codespaces](https://gi
 ### Build Dev Container & connect to it
 
 - Host Dev Container locally
-  - ...
+  - Clone the MaMpf Git repo locally. Make sure to also include the `pdfcomprezzor` submodule by using `git clone --recurse-submodules`. If you've already cloned the repo without the `--recurse-submodules` flag, run `git submodule update --init --recursive`.<br>If you're working on Windows, we highly recommend to use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) (with the latest Ubuntu LTS, at the time of writing 24.04 Noble). This will result in a much faster performance of the Dev Containers.
+  - Open VSCode. In the bottom-left corner, click on TODO.
 - Host Dev Container on GitHub Codespaces
   - In this scenario, you simply go to the MaMpf repo, click on the `Code` button, then on the `+` button to create a new dev container.<br>
     <img width="1250" alt="Plus button on the MaMpf repo to create a new codespace" src="https://github.com/user-attachments/assets/86b507e8-35c9-4d7a-9484-6a85b022ac17" />
-
   - Usually, you won't have to create multiple codespaces. Instead, save some resources and only use one. Inside the container, you can use `git`, `git pull`, `git switch` etc. just like you're used to.
   - If asked, click on `Open in Visual Studio Code`, and *not* `Open in Browser`. The `Open in Visual Studio Code` option should open a new browser tab that requests permission to open the codespace in your locally running VSCode.
 
