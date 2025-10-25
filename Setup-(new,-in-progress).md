@@ -28,6 +28,19 @@ For the "Cloud" option, you could for example use [GitHub Codespaces](https://gi
 
 <sub>For other IDEs, please refer to their documentation on Dev Containers. Note that we highly recommend VSCode as the majority of the team uses it and therefore you can be sure that things like testing, debugging etc. work out of the box (since due to us using this editor, we have strong incentives to make this work 😄). We don't guarantee the setup to work out of the box for other IDEs. Reach out to us in case you want to use another IDE.</sub>
 
+### Build Dev Container & connect to it
+
+- Host Dev Container locally
+  - ...
+- Host Dev Container on GitHub Codespaces
+  - In this scenario, you simply go to the MaMpf repo, click on the `Code` button, then on the `+` button to create a new dev container.
+<img width="1250" height="290" alt="Plus button on the MaMpf repo to create a new codespace" src="https://github.com/user-attachments/assets/86b507e8-35c9-4d7a-9484-6a85b022ac17" />
+
+  - Usually, you won't have to create multiple codespaces. Instead, save some resources and only use one. Inside the container, you can use `git`, `git pull`, `git switch` etc. just like you're used to.
+  - If asked, click on `Open in Visual Studio Code`, and *not* `Open in Browser`. This should open a new browser tab that requests permission to open the codespace in your locally running VSCode.
+
+In either case, this will build the complete environment by using Docker, which will take around 10-15 minutes (once for the initial setup, without any caching). Prepare some tea and let's see you on the [Developing page](TODO) afterwards.
+
 
 ## Help: my Dev Container did not properly start
 
