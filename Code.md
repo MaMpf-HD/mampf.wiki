@@ -1,5 +1,5 @@
 > [!warning]
-> This page is oudated / not necessary anymore since we now use Dev Containers where all of this is already pre-configured for you.
+> This page is outdated / not necessary anymore since we now use Dev Containers where all of this is already pre-configured for you.
 
 ## Linting 💫
 
