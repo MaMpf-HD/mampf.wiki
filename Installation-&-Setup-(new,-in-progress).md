@@ -1,6 +1,6 @@
 ## Background
 
-If this is your first contact with developing MaMpf: a warm welcome to the team and thanks for being part of it ❤ Here is how to get started. For development, we use [**Dev Containers**](https://containers.dev/):
+If this is your first contact with developing MaMpf: a warm welcome from the team and thanks for being part of it ❤ Here is how to get started. For development, we use [**Dev Containers**](https://containers.dev/):
 
 > A development container (or dev container for short) allows you to use a container as a full-featured development environment. It can be used to run an application, to separate tools, libraries, or runtimes needed for working with a codebase, and to aid in continuous integration and testing. Dev containers can be run locally or remotely, in a private or public cloud, in a variety of [supporting tools and editors](https://containers.dev/supporting).
 
@@ -14,4 +14,15 @@ There are a few possible choices for how you can make use of the DevContainer:
   - Code editor installed locally
 - Dev Container hosted in the Cloud
   - Code editor installed locally
-  - Code editor in the browser
+  - Code editor in the browser (probably not the best option in the long run)
+
+For the "Cloud" option, you could for example use [GitHub Codespaces](https://github.com/features/codespaces). This is especially useful if your PC doesn't have more than 20 GB of RAM or is in general not powerful enough to smoothly run MaMpf. You get a certain quota of free Codespace minutes and can later still decide if you want to instead host the Dev Containers locally.
+
+### Pre-requisites
+
+In all scenarios, you have to use some code editor / IDE that supports Dev Containers. 
+- For VSCode, install the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension if you want to host the dev containers locally. Install the [GitHub Codespaces](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension if you want to hos the dev containers on the cloud (Codespaces). No harm if you install both extensions.
+- <sub>For other IDEs, please refer to their documentation on Dev Container. Note that we highly recommend VSCode as the majority of the team uses it and therefore you can be sure that things like testing, debugging etc. work out of the box there (since we made sure this is the case). We don't guarantee it to work out of the box for other IDEs. Reach out to us in case you want to use another IDE.</sub>
+
+
+
