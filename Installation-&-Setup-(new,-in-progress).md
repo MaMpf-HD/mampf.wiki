@@ -12,14 +12,28 @@ There are a few possible choices for how you can make use of the DevContainer:
 
 - Dev Container hosted locally
   - Code editor installed locally
-- Dev Container hosted in the Cloud
+- Dev Container hosted in the cloud
   - Code editor installed locally
   - Code editor in the browser (probably not the best option in the long run)
 
-For the "Cloud" option, you could for example use [GitHub Codespaces](https://github.com/features/codespaces). This is especially useful if your PC doesn't have more than 20 GB of RAM or is in general not powerful enough to smoothly run MaMpf. You get a certain quota of free Codespace minutes and can later still decide if you want to instead host the Dev Containers locally.
+For the "Cloud" option, you could for example use [GitHub Codespaces](https://github.com/features/codespaces). This is especially useful if your PC doesn't have more than 20 GB of RAM or is in general not powerful enough to smoothly run MaMpf. You get a certain quota of free Codespace minutes and can later still decide if you want to instead host the Dev Containers locally. The cloud option is also useful if you want to develop on multiple devices.
 
 ### Pre-requisites
 
-In all scenarios, you have to use some code editor / IDE that supports Dev Containers. 
-- For VSCode, install the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension if you want to host the dev containers locally. Install the [GitHub Codespaces](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension if you want to host the dev containers on the cloud (Codespaces). No harm if you install both extensions.
-- <sub>For other IDEs, please refer to their documentation on Dev Containers. Note that we highly recommend VSCode as the majority of the team uses it and therefore you can be sure that things like testing, debugging etc. work out of the box (since due to us using this editor, we have strong incentives to make this work 😄). We don't guarantee the setup to work out of the box for other IDEs. Reach out to us in case you want to use another IDE.</sub>
+- Host Dev Container locally (recommended if your PC is powerful enough)
+  - Install the [**Docker Desktop**](https://www.docker.com/products/docker-desktop/) app.
+  - For VSCode, install the [**Dev Containers**](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
+- Host Dev Container on GitHub Codespaces (recommended to get started the quickest & to develop on multiple devices)
+  - For VSCode, install the [**GitHub Codespaces**](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension.
+
+<sub>For other IDEs, please refer to their documentation on Dev Containers. Note that we highly recommend VSCode as the majority of the team uses it and therefore you can be sure that things like testing, debugging etc. work out of the box (since due to us using this editor, we have strong incentives to make this work 😄). We don't guarantee the setup to work out of the box for other IDEs. Reach out to us in case you want to use another IDE.</sub>
+
+
+## Help: my Dev Container did not properly start
+
+TODO: talk about recovery container
+
+- Codespaces: Rebuild Container
+- Codespaces: View Creation log
+- Dev Containers: Show Container Log
+- Dev Containers: Rebuild?
