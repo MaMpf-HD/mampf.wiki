@@ -3,7 +3,7 @@
 - [`next`](https://mampf-next.mathi.uni-heidelberg.de): Latest development code. From here, continuous releases are merged into `main`.
 - [`experimental`](https://mampf-experimental.mathi.uni-heidelberg.de): Experimental branch that is unstable. We force push to it to set its HEAD to commits we like to test. To force push to any commit, checkout any other branch, find the relevant commit id, then do `git branch -f experimental <commit-id>`, followed by `git push -f origin experimental`.
 
-Generally, we try to follow [this workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) closely, but _without_ a separate release branch. Furthermore, we try to incorporate [semantic versioning](https://semver.org/), although this is not a high priority as users always use the latest version, so breaking changes are not a problem per se.
+Generally, we try to follow [this workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) closely, but _without_ a separate release branch (and we use "next" instead of "development" as name). Furthermore, we try to incorporate [semantic versioning](https://semver.org/), although this is not a high priority as users always use the latest version, so breaking changes are not a problem per se.
 
 <img alt="Git branches workflow" src="https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1263" width="500px"/>
 
