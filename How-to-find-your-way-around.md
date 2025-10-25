@@ -2,7 +2,7 @@
 
 MaMpf is a huge codebase built over the years. When developing a new feature, fixing a bug etc., it's essential to find your way around in the codebase. Here are some tips:
 
-- Get to know Ruby on Rails in general, the guides are great, e.g. for [Active Record Basics](https://guides.rubyonrails.org/active_record_basics.html).
+- Get to know Ruby on Rails in general, the guides are great. E.g. [Getting Started with Rails](https://guides.rubyonrails.org/getting_started.html) and [Active Record Basics](https://guides.rubyonrails.org/active_record_basics.html).
 - Get to know the Rails control flow. For this, you should know about the Model-View-Controller (MVC) pattern. This will ease finding relevant files a lot if you know how the flow well ... "flows".
 - As we develop full-stack: the way I identify the portions of code that correspond to some button/view/etc. in the frontend is from **outside to inside**:
    - On your localhost, open MaMpf and browse through it. Imagine you need to change a feature on the `/main/start` page. Open the browser dev tools there. Use `Select an element to inspect it` (`Ctrl + Shift + C`) to highlight the element in the DOM tree. Most of the time, some combination of CSS classes used for that specific component is enough to pin-point the location in the code. That is, copy this string, e.g. `far fa-bookmark text-light me-2`.
