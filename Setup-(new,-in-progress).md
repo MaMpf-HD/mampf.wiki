@@ -34,7 +34,7 @@ For the "Cloud" option, you could for example use [GitHub Codespaces](https://gi
   - ...
 - Host Dev Container on GitHub Codespaces
   - In this scenario, you simply go to the MaMpf repo, click on the `Code` button, then on the `+` button to create a new dev container.
-<img width="1250" height="290" alt="Plus button on the MaMpf repo to create a new codespace" src="https://github.com/user-attachments/assets/86b507e8-35c9-4d7a-9484-6a85b022ac17" />
+<img width="1250" alt="Plus button on the MaMpf repo to create a new codespace" src="https://github.com/user-attachments/assets/86b507e8-35c9-4d7a-9484-6a85b022ac17" />
 
   - Usually, you won't have to create multiple codespaces. Instead, save some resources and only use one. Inside the container, you can use `git`, `git pull`, `git switch` etc. just like you're used to.
   - If asked, click on `Open in Visual Studio Code`, and *not* `Open in Browser`. This should open a new browser tab that requests permission to open the codespace in your locally running VSCode.
