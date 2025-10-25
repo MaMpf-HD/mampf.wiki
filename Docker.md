@@ -1,3 +1,6 @@
+> [!warning]
+> This page is outdated since we now use Dev Containers. Please refer to the respective [Setup](setup) & [Development](development) guide.
+
 We use Docker as virtualization engine. It allows us to share the same environments across multiple PCs and to easily scale our production system (add more workers). Docker compose is used to manage our multi-container application.
 
 ## Useful commands
