@@ -1,3 +1,6 @@
+> [!warning]
+> This page is outdated, please refer to the new [Setup guide](setup)
+
 ## Installing MaMpf on your server or locally
 
 The following two guides are likely to be outdated. Instead, start with the section below if you're a new team member.
