@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Setup](Setup) & [Developing](Developing)
 - [GitHub](GitHub‐related)
-- [How to find your way around](How-to-find-your-way-around) & [Helpful resources](Helpful-resources)
+- [How to find your way around](How-to-find-your-way-around)
 
 ## Archive
 - [Installation & Setup](Installation-&-Setup)
@@ -9,3 +9,4 @@
 - [Database](database)
 - [Code](code)
 - [Testing](Testing-✔)
+- [Helpful resources](Helpful-resources)
