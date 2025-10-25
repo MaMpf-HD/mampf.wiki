@@ -8,7 +8,7 @@ The Dev Container is started inside the main container where the MaMpf Rails app
 
 All that is left to do, is to fill the database with some initial dummy data ("pre-seeding") and to start the MaMpf Rails server afterwards. You can do so by using the respective **VSCode tasks**. Use the command `Run Task` to do so (the tasks should have self-explanatory names). The task to start the MaMpf app is a special build task that you can also invoke via `Ctrl+Shift+B`.
 
-Alternatively, and especially in other IDEs, you can seed the database and start the app via the terminal: `just seed`, then `just up`. In fact, all the VSCode tasks do is to invoke these commands.
+Alternatively, and especially in other IDEs, you can seed the database and start the app via the terminal: `just seed`, then `just up`. In fact, all that the VSCode tasks do is to invoke these commands.
 
 Finally, go to the **ports** pane by using the `Toggle Ports` command. The ports are labeled and should be self-explanatory. Click on the world icon to open the local address. Access every port in the Browser and find out what it does.
 
@@ -17,19 +17,13 @@ Finally, go to the **ports** pane by using the `Toggle Ports` command. The ports
 
 ## Debugging
 
-Debugging is essential to understand the control flow and to quickly fix errors. You can easily debug the backend Ruby on Rails code and everything should be ready to go.
-
-Simply access the [Debug pane](https://code.visualstudio.com/docs/debugtest/debugging#_debugger-user-interface) and start the config named "Debug MaMpf Backend" (press `F5`). Set a breakpoint somewhere, e.g. at the beginning of the `MainController:start` method. When you then navigate to the respective page in the browser, the debugger should halt. Learn more about debugging in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/debugging).
+Debugging is essential to understand the control flow and to quickly fix errors. You can easily debug the backend Ruby on Rails code. Access the [Debug pane](https://code.visualstudio.com/docs/debugtest/debugging#_debugger-user-interface) and start the config named "Debug MaMpf Backend" (press `F5`). Set a breakpoint somewhere, e.g. at the beginning of the `MainController:start` method. When you then navigate to the respective page in the browser, the debugger should halt. Learn more about debugging in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/debugging).
 
 
 ## Testing (unit tests)
 
-We use [RSpec](https://rspec.info/) to unit-test our Ruby on Rails backend. Navigate to a model test in the `spec/models` folder. Click on the "Play button" next to the test definitions to run the respective test. Learn more about running and debugging tests in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/testing#_run-and-debug-tests).
-
-Note that we also run through all tests in GitHub Actions when you make a pull request. If they fail, please fix your code (or sometimes the test). For new features, always add new tests.
+We use [RSpec](https://rspec.info/) to unit-test our Ruby on Rails backend. Navigate to a model test in the `spec/models` folder. Click on the "Play button" next to the test definitions to run the respective test. Learn more about running and debugging tests in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/testing#_run-and-debug-tests). Note that we also run through all unit tests in GitHub Actions when you make a pull request.
 
 ## Testing (integration tests)
 
-TODO
-
-
+While unit tests are fine, we also want to test our app from a user's point of view, i.e. in the browser. There, we make sure that certain scenarios don't fail, e.g. logging in as a user, registering to a lecture etc. We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
