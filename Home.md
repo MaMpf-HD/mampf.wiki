@@ -7,8 +7,7 @@
 <br><sub>Just keep in mind that we currently don't have resources to keep it up-to-date. But apart from some design changes, most pages in the docs should be helpful, even for the latest version of MaMpf.</sub>
 
 > [!tip]
-> Starting out as **new MaMpf developer**? See how to set everything up [here in the Wiki](https://github.com/MaMpf-HD/mampf/wiki/Installation-&-Setup).
-> <br>Note that the single most important command will be `just`. After having set up everything, just run that command and it will tell you what you can do 😊
+> Starting out as **new MaMpf developer**? See how to set everything up [here in the Wiki](https://github.com/MaMpf-HD/mampf/wiki/Setup).
 
 ---
 
