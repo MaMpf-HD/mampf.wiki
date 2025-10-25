@@ -1,5 +1,5 @@
 > [!warning]
-> This page is outdated, please refer to the new [Setup](Setup) and [Development](Development) guides.
+> This page is outdated, please refer to the new [Setup](Setup) and [Developing](Developing) guides.
 
 ## Installing MaMpf on your server or locally
 
