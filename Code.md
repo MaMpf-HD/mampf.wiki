@@ -1,3 +1,6 @@
+> [!warning]
+> This page is oudated / not necessary anymore since we now use Dev Containers where all of this is already pre-configured for you.
+
 ## Linting 💫
 
 We have different linters in place checking for style guideline violations (also in our CI/CD pipeline for every PR). Most of the linters are directly available and ready to use if you install the [**recommended extensions**](https://code.visualstudio.com/docs/editor/extension-marketplace#_recommended-extensions) in the VSCode marketplace (we've set up the recommendations specifically for MaMpf).
