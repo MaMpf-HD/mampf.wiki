@@ -21,8 +21,5 @@ For the "Cloud" option, you could for example use [GitHub Codespaces](https://gi
 ### Pre-requisites
 
 In all scenarios, you have to use some code editor / IDE that supports Dev Containers. 
-- For VSCode, install the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension if you want to host the dev containers locally. Install the [GitHub Codespaces](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension if you want to hos the dev containers on the cloud (Codespaces). No harm if you install both extensions.
-- <sub>For other IDEs, please refer to their documentation on Dev Container. Note that we highly recommend VSCode as the majority of the team uses it and therefore you can be sure that things like testing, debugging etc. work out of the box there (since we made sure this is the case). We don't guarantee it to work out of the box for other IDEs. Reach out to us in case you want to use another IDE.</sub>
-
-
-
+- For VSCode, install the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension if you want to host the dev containers locally. Install the [GitHub Codespaces](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension if you want to host the dev containers on the cloud (Codespaces). No harm if you install both extensions.
+- <sub>For other IDEs, please refer to their documentation on Dev Containers. Note that we highly recommend VSCode as the majority of the team uses it and therefore you can be sure that things like testing, debugging etc. work out of the box (since due to us using this editor, we have strong incentive to make it work 😄). We don't guarantee this to work out of the box for other IDEs. Reach out to us in case you want to use another IDE.</sub>
