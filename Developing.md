@@ -15,7 +15,7 @@ Alternatively, and especially in other IDEs, you can seed the database and start
 
 Finally, go to the **ports** pane by using the `Toggle Ports` command. The ports are labeled and should be self-explanatory. Click on the world icon to open the local address. Access every port in the Browser and find out what it does.
 
-✨ Congratulations, you are now ready to change MaMpf code, see how it affects the app locally, and then commit the changes and push it to a new branch.
+✨ Congratulations, you are now ready to change MaMpf code, see how it affects the app locally, and then commit the changes in a new branch to then create a Pull Request (PR).
 
 
 ## Debugging
