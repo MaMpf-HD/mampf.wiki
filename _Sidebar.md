@@ -1,5 +1,5 @@
 - [**Home**](Home)
-- [**Setup**](Setup) & [Developing](Developing)
+- [**Setup**](Setup) & [**Developing**](Developing)
 - [**GitHub**](GitHub‐related)
 - [**How to find your way around**](How-to-find-your-way-around)
 
