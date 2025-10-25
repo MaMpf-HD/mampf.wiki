@@ -4,10 +4,17 @@ _This wiki page assumes that you have a working Dev Container as discussed in th
 
 ## Starting the MaMpf app
 
-The Dev Container is started inside the main container where the MaMpf Rails app itself can run (and not to a database container as an example). So you just need to run a command that spins up the Rails server.
-- If you've built the container for the first time, you need to add some dummy data to the database (which we call "pre-seeding"): simply run `just seed` in the terminal. Or even easier, use the VSCode command `Run Task` to do so.
-- Afterwards, start the MaMpf app by running `just up` in the terminal. Or easier: press `Ctrl+Shift+B` to run the default build task; all it's doing is running `just up` without you having to type it :)
+The Dev Container is started inside the main container where the MaMpf Rails app itself can be run. There are also other containers, e.g. a database container and an nginx container, but they should have already been started for you. To check this, go to the Containers pane.
 
-Finally, go to the ports pane by using the `Toggle Ports` command. The ports are labeled and should be self-explanatory. Click on the world icon to open the local address. Access every port and find out what it does.
+All that is left to do, is to fill the database with some initial dummy data ("pre-seeding") and to start the MaMpf Rails server afterwards. You can do so by using the respective **VSCode tasks**. Use the command `Run Task` to do so (the tasks should have self-explanatory names). The task to start the MaMpf app is a special build task that you can also invoke via `Ctrl+Shift+B`.
+
+Alternatively, and especially in other IDEs, you can seed the database and start the app via the terminal: `just seed`, then `just up`. In fact, all the VSCode tasks do is to invoke these commands.
+
+Finally, go to the **ports** pane by using the `Toggle Ports` command. The ports are labeled and should be self-explanatory. Click on the world icon to open the local address. Access every port in the Browser and find out what it does.
 
 ✨ Congratulations, you are now ready to change MaMpf code, see how it affects the app locally, and then commit the changes and push it to a new branch.
+
+
+## Debugging
+
+You can easily debug the backend Ruby on Rails code and everything should be ready to go. Simply access the [Debug pane](https://code.visualstudio.com/docs/debugtest/debugging#_debugger-user-interface) and start the config named "Debug MaMpf Backend" (press `F5`). Set a breakpoint somewhere, e.g. a controller. When you then navigate to the respective page in the browser, the debugger should halt. Learn more about debugging in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/debugging).
