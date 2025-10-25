@@ -1,5 +1,5 @@
 > [!warning]
-> This page is outdated, please refer to the new [Developing guide](developing)
+> This page is outdated, please refer to the new [Developing](Developing) guide.
 
 ## **🌟 Unit tests**
 
