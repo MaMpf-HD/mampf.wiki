@@ -28,9 +28,6 @@ We make extensive use of CI/CD via GitHub Actions, e.g. to run a linter, our tes
    - When letting somebody review your code, ask yourself: is this code really ready for the final review? Would I like to review this code?
    - Use the "meta" values, e.g. give your PRs a label, assign it to a person etc. This helps in finding it later on.
    - When reading your PR comment, the reviewer should know exactly what it is about, what's its scope and what it maybe even doesn't touch upon. You may even add a small section with points that you think deserve special attention when reviewing. If your PR does some small "off-topic" things, include them in a dedicated "Off-topic" section in the PR comment as well, just for the sake of completeness.
-- Other sane Git conventions ;)
-- Conventions may be adjusted but should be documented.
-
 
 ## Submodules
 
