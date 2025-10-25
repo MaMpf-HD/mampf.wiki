@@ -1,7 +1,7 @@
 ## Branches
-- `main`: Production code that is live [here](https://mampf.mathi.uni-heidelberg.de). May only be ahead of `next` by hotfix commits.
-- `next`: Latest development code. From here, continuous releases are merged into `main`. Staged environment available [here](https://mampf-next.mathi.uni-heidelberg.de/).
-- `experimental`: Experimental branch that is unstable. We force push to it to set its HEAD to commits we like to test. The respective staged environment is available [here](https://mampf-experimental.mathi.uni-heidelberg.de/). To force push to any commit, checkout any other branch, find the relevant commit id, then do `git branch -f experimental <commit-id>`, followed by `git push -f origin experimental`.
+- [`main`](https://mampf.mathi.uni-heidelberg.de): Production code. May only be ahead of `next` by hotfix commits.
+- [`next`](https://mampf-next.mathi.uni-heidelberg.de): Latest development code. From here, continuous releases are merged into `main`.
+- [`experimental`](https://mampf-experimental.mathi.uni-heidelberg.de): Experimental branch that is unstable. We force push to it to set its HEAD to commits we like to test. To force push to any commit, checkout any other branch, find the relevant commit id, then do `git branch -f experimental <commit-id>`, followed by `git push -f origin experimental`.
 
 Generally, we try to follow [this workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) closely, but _without_ a separate release branch. Furthermore, we try to incorporate [semantic versioning](https://semver.org/), although this is not a high priority as users always use the latest version, so breaking changes are not a problem per se.
 
