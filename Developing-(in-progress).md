@@ -1,5 +1,7 @@
 _This wiki page assumes that you have a working Dev Container as discussed in the setup guide._
 
+<sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
+
 ## Starting the MaMpf app
 
 The Dev Container is started inside the main container where the MaMpf Rails app itself can run (and not to a database container as an example). So you just need to run a command that spins up the Rails server.
