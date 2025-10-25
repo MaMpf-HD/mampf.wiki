@@ -1,3 +1,6 @@
+> [!warning]
+> This page is outdated, please refer to the new [Developing guide](developing)
+
 ## **🌟 Unit tests**
 
 ![testing in vscode](https://github.com/MaMpf-HD/mampf/assets/37160523/e292d022-9a96-4130-94d6-c03be72fa4fe)
