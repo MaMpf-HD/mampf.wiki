@@ -14,9 +14,9 @@ There are a few possible choices for how you can make use of the DevContainer:
   - Code editor installed locally
 - Dev Container hosted in the cloud
   - Code editor installed locally
-  - Code editor in the browser (probably not the best option in the long run)
+  - Code editor in the browser
 
-For the "Cloud" option, you could for example use [GitHub Codespaces](https://github.com/features/codespaces). This is especially useful if your PC doesn't have more than 20 GB of RAM or is in general not powerful enough to smoothly run MaMpf. You get a certain quota of free Codespace minutes and can later still decide if you want to instead host the Dev Containers locally. The cloud option is also useful if you want to develop on multiple devices.
+For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/features/codespaces). This is especially useful if your PC doesn't have more than 20 GB of RAM or is in general not powerful enough to smoothly run MaMpf. GitHub offers you a certain quota of free Codespace minutes (per month). Later, you can still decide if you want to host the Dev Containers locally instead. The cloud option is also useful if you want to develop on multiple devices. With the cloud option, as the name suggests, it is not possible to develop without an Internet connection.
 
 ### Pre-requisites
 
@@ -36,8 +36,10 @@ For the "Cloud" option, you could for example use [GitHub Codespaces](https://gi
 - Host Dev Container on GitHub Codespaces
   - In this scenario, you simply go to the MaMpf repo, click on the `Code` button, then on the `+` button to create a new dev container.<br>
     <img width="1250" alt="Plus button on the MaMpf repo to create a new codespace" src="https://github.com/user-attachments/assets/86b507e8-35c9-4d7a-9484-6a85b022ac17" />
-  - Usually, you won't have to create multiple codespaces. Instead, save some resources and only use one. Inside the container, you can use `git`, `git pull`, `git switch` etc. just like you're used to.
+  - Usually, you won't have to create multiple codespaces. Instead, save some resources and only use one. Inside the container, you can use `git`, `git pull`, `git switch` etc. just like you're used to, so you can easily switch to other branches and commits.
   - If asked, click on `Open in Visual Studio Code`, and *not* `Open in Browser`. The `Open in Visual Studio Code` option should open a new browser tab that requests permission to open the codespace in your locally running VSCode.
+  - About your changes in a codespace. From [here](https://docs.github.com/en/codespaces/about-codespaces/understanding-the-codespace-lifecycle#saving-changes-in-a-codespace):
+      > Your work will be saved on a virtual machine in the cloud. You can close and stop a codespace and return to the saved work later. If you have unsaved changes, your editor will prompt you to save them before exiting. However, if your codespace is deleted, then your work will be deleted too. To persist your work, you will need to commit your changes and push them to your remote repository [...].
   - To see statistics about your Codespace usage, go to the [billing page](https://github.com/settings/billing) in your profile.
   - (optional) If you want to understand how Codespaces are created on GitHub servers, see [this deep dive](https://docs.github.com/en/codespaces/about-codespaces/deep-dive#the-codespace-creation-process).
 
