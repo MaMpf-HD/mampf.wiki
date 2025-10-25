@@ -17,4 +17,19 @@ Finally, go to the **ports** pane by using the `Toggle Ports` command. The ports
 
 ## Debugging
 
-You can easily debug the backend Ruby on Rails code and everything should be ready to go. Simply access the [Debug pane](https://code.visualstudio.com/docs/debugtest/debugging#_debugger-user-interface) and start the config named "Debug MaMpf Backend" (press `F5`). Set a breakpoint somewhere, e.g. a controller. When you then navigate to the respective page in the browser, the debugger should halt. Learn more about debugging in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/debugging).
+Debugging is essential to understand the control flow and to quickly fix errors. You can easily debug the backend Ruby on Rails code and everything should be ready to go.
+
+Simply access the [Debug pane](https://code.visualstudio.com/docs/debugtest/debugging#_debugger-user-interface) and start the config named "Debug MaMpf Backend" (press `F5`). Set a breakpoint somewhere, e.g. at the beginning of the `MainController:start` method. When you then navigate to the respective page in the browser, the debugger should halt. Learn more about debugging in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/debugging).
+
+
+## Testing (unit tests)
+
+We use [RSpec](https://rspec.info/) to unit-test our Ruby on Rails backend. Navigate to a model test in the `spec/models` folder. Click on the "Play button" next to the test definitions to run the respective test. Learn more about running and debugging tests in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/testing#_run-and-debug-tests).
+
+Note that we also run through all tests in GitHub Actions when you make a pull request. If they fail, please fix your code (or sometimes the test). For new features, always add new tests.
+
+## Testing (integration tests)
+
+TODO
+
+
