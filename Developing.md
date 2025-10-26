@@ -30,3 +30,10 @@ We use [RSpec](https://rspec.info/) to unit-test our Ruby on Rails backend. Navi
 ## Testing (integration tests)
 
 While unit tests are fine, we also want to test our app from a user's point of view, i.e. in the browser. There, we make sure that certain scenarios don't fail, e.g. logging in as a user, registering to a lecture etc. We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
+
+---
+
+## Help: I don't see anything when clicking on a port
+
+TODO: explain viewing container logs, restarting containers etc.
+
