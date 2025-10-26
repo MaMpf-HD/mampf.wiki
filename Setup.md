@@ -49,7 +49,7 @@ For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/featu
   - To see statistics about your Codespace usage, go to the [billing page](https://github.com/settings/billing) in your profile.
   - (optional) If you want to understand how Codespaces are created on GitHub servers, see [this deep dive](https://docs.github.com/en/codespaces/about-codespaces/deep-dive#the-codespace-creation-process).
 
-In either case, this will build the complete environment by using Docker, which will take around 10-15 minutes (once for the initial setup, without any caching). Prepare some tea and let's see you on the [Developing page](TODO) afterwards.
+In either case, this will build the complete environment by using Docker, which will take around 10-15 minutes (once for the initial setup, without any caching). Prepare some tea and let's see you on the [Developing page](Developing) afterwards.
 
 
 ## Help: I got errors upon building my Dev Container
