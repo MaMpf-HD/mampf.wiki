@@ -52,7 +52,9 @@ For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/featu
 In either case, this will build the complete environment by using Docker, which will take around 10-15 minutes (once for the initial setup, without any caching). Prepare some tea and let's see you on the [Developing page](Developing) afterwards.
 
 
-## Help: I got errors upon building my Dev Container
+## Help
+
+### I get errors upon building my Dev Container
 
 Even though the whole environment is dockerized, there can always occur some errors. Don't panic. You have to investigate what the error is and react accordingly. Whenever something is wrong with the Dev Container configuration itself, luckily, there will be a **recovery container** created for you. This is such that you can edit config files, fix them, and then rebuild the container.
 
