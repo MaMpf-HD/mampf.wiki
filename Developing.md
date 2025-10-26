@@ -37,5 +37,5 @@ While unit tests are fine, we also want to test our app from a user's point of v
 
 ### I don't see anything when clicking on a port
 
-TODO: explain viewing container logs, restarting containers etc.
+TODO: explain viewing container logs, restarting containers etc. explain that initial view takes longer (no caching), e.g. on MaMpf main app
 
