@@ -33,7 +33,9 @@ While unit tests are fine, we also want to test our app from a user's point of v
 
 ---
 
-## Help: I don't see anything when clicking on a port
+## Help
+
+### I don't see anything when clicking on a port
 
 TODO: explain viewing container logs, restarting containers etc.
 
