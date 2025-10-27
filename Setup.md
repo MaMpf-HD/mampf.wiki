@@ -35,7 +35,7 @@ For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/featu
 
 - Host Dev Container locally
   - Clone the MaMpf Git repo locally. Make sure to also include the `pdfcomprezzor` submodule by using `git clone --recurse-submodules`. If you've already cloned the repo without the `--recurse-submodules` flag, run `git submodule update --init --recursive`.<br>If you're working on Windows, we highly recommend to use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) (with the latest Ubuntu LTS, at the time of writing 24.04 Noble). This will result in a much faster performance of the Dev Containers.
-  - Open VSCode. In the bottom-left corner, click on TODO.
+  - Open VSCode. In the bottom-left corner, click on the flash symbol, then on `Reopen in Container`.
 - Host Dev Container on GitHub Codespaces
   - In this scenario, you simply go to the MaMpf repo, click on the `Code` button, then on the `+` button to create a new dev container.<br>
     <img width="1250" alt="Plus button on the MaMpf repo to create a new codespace" src="https://github.com/user-attachments/assets/86b507e8-35c9-4d7a-9484-6a85b022ac17" />
