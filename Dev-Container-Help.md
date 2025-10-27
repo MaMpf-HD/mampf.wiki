@@ -1,10 +1,10 @@
+<sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
+
 ## FAQ: I get errors upon building my Dev Container
 
 Even though the whole environment is dockerized, there can always occur some errors. Don't panic. You have to investigate what the error is and react accordingly. Whenever something is wrong with the Dev Container configuration itself, luckily, there will be a **recovery container** created for you. This is such that you can edit config files, fix them, and then rebuild the container.
 
 Note that you as a team member will probably not have to edit these files. In case something is not working with the Dev Containers, ask for help. But please always include a log, otherwise we cannot help.
-
-<sub>In the following, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
 
 - In a Dev Container hosted locally
   - In VSCode, use the commands `Dev Containers: Show Container Log` and `Dev Containers: Reopen in Container`.
