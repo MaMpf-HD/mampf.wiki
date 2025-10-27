@@ -29,4 +29,9 @@ We use [RSpec](https://rspec.info/) to unit-test our Ruby on Rails backend. Navi
 
 ## Testing (integration tests)
 
-While unit tests are fine, we also want to test our app from a user's point of view, i.e. in the browser. There, we make sure that certain scenarios don't fail, e.g. logging in as a user, registering to a lecture etc. We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
+While unit tests are fine, we also want to test our app from a user's point of view, i.e. in the browser. There we make sure that certain scenarios don't fail, e.g. logging in as a user, registering to a lecture etc. We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
+
+> [!warning]
+> Admittedly, my proposed solution for Cypress inside Dev Containers is very ugly. Cypress talks to an X11 server which is shown via xpra in your browser. The Cypress window is therefore a bit blurry and also very sluggish to handle. A new solution is in development behind the scenes, using [Playwright](https://playwright.dev/) instead of Cypress. For now, this setup is just for the case where we have to debug a failing CI test locally.
+
+
