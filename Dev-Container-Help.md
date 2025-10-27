@@ -1,5 +1,6 @@
 <sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
 
+
 ## FAQ: I get errors upon building my Dev Container
 
 Even though the whole environment is dockerized, there can always occur some errors. Don't panic. You have to investigate what the error is and react accordingly. Whenever something is wrong with the Dev Container configuration itself, luckily, there will be a **recovery container** created for you. This is such that you can edit config files, fix them, and then rebuild the container.
@@ -12,6 +13,18 @@ Note that you as a team member will probably not have to edit these files. In ca
 - In a Dev Container hosted on GitHub Codespaces
   - In VSCode, use the commands `Codespaces: View Creation log` and `Codespaces: Rebuild Container`.
   - You might find [this page about GitHub Codespaces logs](https://docs.github.com/en/codespaces/troubleshooting/github-codespaces-logs) helpful.
+
+
+## FAQ: After starting the codespace, the `postCreateCommand` runs, but at the end it looks like it hangs
+
+<img width="3156" src="https://github.com/user-attachments/assets/d89e61e9-43ba-4709-9012-d6104620d8b7" />
+
+Sometimes after having rebuilt a container, this happens to me. It's probably some VSCode Dev Container issue that you shouldn't worry about too much. It seems like the script is still run until completion in the background, just the last part is not correctly logged to this pane. Use the command `View Creation Log` to see the full log. You should find this emoji somewhere at the end: 👋.
+
+Note that you can always rerun the boot script again, it is idempotent: `.devcontainer/boot.sh`. Furthermore, if your shell looks something like this, the script probably ran through fine:
+
+<img width="400" src="https://github.com/user-attachments/assets/685966f2-6242-429f-8e2a-cd7b310f90bd" />
+
 
 ## FAQ: I don't see any MaMpf-related VSCode Tasks
 
