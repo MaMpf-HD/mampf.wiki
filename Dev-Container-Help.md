@@ -13,6 +13,9 @@ Note that you as a team member will probably not have to edit these files. In ca
   - In VSCode, use the commands `Codespaces: View Creation log` and `Codespaces: Rebuild Container`.
   - You might find [this page about GitHub Codespaces logs](https://docs.github.com/en/codespaces/troubleshooting/github-codespaces-logs) helpful.
 
+## FAQ: I don't see any MaMpf-related VSCode Tasks
+
+We use an extension that lets us configure VSCode tasks with `just`. Sometimes, it doesn't automatically detect the available tasks in the workspace. To let it find them, use the command `Run Task`, then: `vscode-just: Run default recipe`. Afterwards, when you use the command `Run Task` again, it should show MaMpf-related tasks that we specified in `.vscode/tasks.json`.
 
 ## FAQ: I don't see anything when clicking on a port
 
