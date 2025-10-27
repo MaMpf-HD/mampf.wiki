@@ -49,7 +49,11 @@ For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/featu
   - To see statistics about your Codespace usage, go to the [billing page](https://github.com/settings/billing) in your profile.
   - (optional) If you want to understand how Codespaces are created on GitHub servers, see [this deep dive](https://docs.github.com/en/codespaces/about-codespaces/deep-dive#the-codespace-creation-process).
 
-In either case, this will build the complete environment by using Docker, which will take around 10-15 minutes (once for the initial setup, without any caching). Prepare some tea and let's see you on the [Developing page](Developing) afterwards.
+In either case, this will build the complete environment by using Docker, which will take around 10-15 minutes (once for the initial setup, without any caching). Prepare some tea and let's see you on the [**Developing page**](Developing) afterwards.
 
 > [!tip]
 > If something doesn't work, take a look at the [help section](Dev-Container-Help).
+
+If you're new to Rails, this might be a good moment to look into the [Rails Getting Started Guide](https://guides.rubyonrails.org/getting_started.html). To work through it, you will have to locally install Ruby. We recommend [rbenv](https://github.com/rbenv/rbenv) as environment manager. In the Docker container itself, you don't have to worry about this, but if you followed this wiki until here, it will take some time until the Docker build is finished. And it's never a harm to have some local Ruby version outside of a Docker container anyways :)
+
+
