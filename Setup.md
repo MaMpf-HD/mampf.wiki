@@ -50,3 +50,6 @@ For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/featu
   - (optional) If you want to understand how Codespaces are created on GitHub servers, see [this deep dive](https://docs.github.com/en/codespaces/about-codespaces/deep-dive#the-codespace-creation-process).
 
 In either case, this will build the complete environment by using Docker, which will take around 10-15 minutes (once for the initial setup, without any caching). Prepare some tea and let's see you on the [Developing page](Developing) afterwards.
+
+> [!tip]
+> If something doesn't work, take a look at the [help section](Dev-Container-Help).
