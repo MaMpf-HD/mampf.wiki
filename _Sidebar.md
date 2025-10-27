@@ -1,7 +1,7 @@
 ### MaMpf Wiki
 
 - [**Home**](Home)
-- [**Setup**](Setup) & [**Developing**](Developing)
+- [**Setup**](Setup) & [**Developing**](Developing) & [**Help**](Dev-Container-Help)
 - [**GitHub**](GitHub‐related)
 - [**How to find your way around**](How-to-find-your-way-around)
 
