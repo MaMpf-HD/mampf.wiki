@@ -32,5 +32,7 @@ We use an extension that lets us configure VSCode tasks with `just`. Sometimes, 
 
 ## FAQ: I don't see anything when clicking on a port
 
+For some ports you have to start something in order to see something in the browser. This should be marked in the port label, e.g. `MaMpf App (needs manual start)`. In this case, use the `Run Task` command to start the respective app.
+
 TODO: explain viewing container logs, restarting containers etc. explain that initial view takes longer (no caching), e.g. on MaMpf main app
 
