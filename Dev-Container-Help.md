@@ -12,3 +12,9 @@ Note that you as a team member will probably not have to edit these files. In ca
 - In a Dev Container hosted on GitHub Codespaces
   - In VSCode, use the commands `Codespaces: View Creation log` and `Codespaces: Rebuild Container`.
   - You might find [this page about GitHub Codespaces logs](https://docs.github.com/en/codespaces/troubleshooting/github-codespaces-logs) helpful.
+
+
+## FAQ: I don't see anything when clicking on a port
+
+TODO: explain viewing container logs, restarting containers etc. explain that initial view takes longer (no caching), e.g. on MaMpf main app
+
