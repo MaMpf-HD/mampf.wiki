@@ -17,7 +17,7 @@ Note that you as a team member will probably not have to edit these files. In ca
 
 ## FAQ: I get permission denied errors
 
-Usually, permissions for the files of the MaMpf repo should be correctly set. If not, try to run the following command in the Dev Container:
+Usually, permissions for the files of the MaMpf repo should be correctly set. If not, try to run the following command in the Dev Container, which will make the `mampf` user the owner of all workspace files.
 
 ```sh
 cd /workspaces/mampf/
