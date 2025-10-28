@@ -19,7 +19,7 @@ Note that you as a team member will probably not have to edit these files. In ca
 
 Usually, permissions for the files of the MaMpf repo should be correctly set. If not, try to run the following command in the Dev Container:
 
-```
+```sh
 cd /workspaces/mampf/
 sudo chown -R mampf ./
 ```
