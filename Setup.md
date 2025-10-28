@@ -17,7 +17,7 @@ There are a few possible choices for how you can make use of the DevContainer:
   - Code editor installed locally
 - Dev Container hosted in the cloud
   - Code editor installed locally
-  - Code editor in the browser
+  - Code editor in the browser (not recommended)
 
 For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/features/codespaces). This is especially useful if your PC doesn't have more than 20 GB of RAM or is in general not powerful enough to smoothly run MaMpf. GitHub offers you a certain quota of free Codespace minutes (per month). Later, you can still decide if you want to host the Dev Containers locally instead. The cloud option is also useful if you want to develop on multiple devices. With the cloud option, as the name suggests, it is not possible to develop without an Internet connection.
 
