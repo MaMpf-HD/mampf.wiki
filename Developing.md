@@ -1,6 +1,3 @@
-> [!warning]
-> This page is currently not yet finished and under development. Things might be subject to change!
-
 _This wiki page assumes that you have a working Dev Container as discussed in the [Setup](Setup) guide._
 
 <sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
