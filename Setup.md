@@ -13,21 +13,20 @@ The goal is to reduce annoying onboarding "setup pain". No need to install Node.
 
 There are a few possible choices for how you can make use of the DevContainer:
 
-- Dev Container hosted locally
+- Dev Container hosted locally (recommended if your PC is powerful enough)
   - Code editor installed locally
 - Dev Container hosted in the cloud
-  - Code editor installed locally
+  - Code editor installed locally (recommended to get started the quickest & to develop on multiple devices)
   - Code editor in the browser (not recommended)
 
 For the "Cloud" option, you can use [GitHub Codespaces](https://github.com/features/codespaces). This is especially useful if your PC doesn't have more than 20 GB of RAM or is in general not powerful enough to smoothly run MaMpf. GitHub offers you a certain quota of free Codespace minutes (per month). Later, you can still decide if you want to host the Dev Containers locally instead. The cloud option is also useful if you want to develop on multiple devices. With the cloud option, as the name suggests, it is not possible to develop without an Internet connection.
 
 ### Pre-requisites
 
-- Host Dev Container locally (recommended if your PC is powerful enough)
-  - Install the [**Docker Desktop**](https://www.docker.com/products/docker-desktop/) app.
-  - For VSCode, install the [**Dev Containers**](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
-- Host Dev Container on GitHub Codespaces (recommended to get started the quickest & to develop on multiple devices)
-  - For VSCode, install the [**GitHub Codespaces**](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension.
+- Host Dev Container locally
+  - Install the [**Docker Desktop**](https://www.docker.com/products/docker-desktop/) app. And in VSCode, install the [**Dev Containers**](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
+- Host Dev Container on GitHub Codespaces
+  - In VSCode, install the [**GitHub Codespaces**](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension.
 
 <sub>For other IDEs, please refer to their documentation on Dev Containers. Note that we highly recommend VSCode as the majority of the team uses it and therefore you can be sure that things like testing, debugging etc. work out of the box (since due to us using VSCode, we have strong incentives to make this work 😄). We don't guarantee the setup to work out of the box for other IDEs. Reach out to us in case you want to use another IDE.</sub>
 
