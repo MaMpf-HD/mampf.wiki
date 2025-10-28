@@ -9,11 +9,13 @@ _This wiki page assumes that you have a working Dev Container as discussed in th
 
 The Dev Container is started inside the main container where the MaMpf Rails app itself can be run. There are also other containers, e.g. a database container and an nginx container, but they should have already been started for you. To check this, go to the Containers pane.
 
+<img width="500" src="https://github.com/user-attachments/assets/f94d7d5f-5994-43fa-9d84-637ced3aa36e" />
+
 All that is left to do, is to fill the database with some initial dummy data ("pre-seeding") and to start the MaMpf Rails server afterwards. You can do so by using the respective **VSCode tasks**. Use the command `Run Task` to do so (the tasks should have self-explanatory names). The task to start the MaMpf app is a special build task that you can also invoke via `Ctrl+Shift+B`.
 
 Alternatively, and especially in other IDEs, you can seed the database and start the app via the terminal: `just seed`, then `just up`. In fact, all that the VSCode tasks do is to invoke these commands.
 
-Finally, go to the **ports** pane by using the `Toggle Ports` command. The ports are labeled and should be self-explanatory. Click on the world icon to open the local address. Access every port in the Browser and find out what it does.
+Finally, go to the **ports** pane by using the `Toggle Ports` command. The ports are labeled and should be self-explanatory. Click on the world icon to open the local address. Access every port in the Browser and find out what it does. Also see [this FAQ](https://github.com/MaMpf-HD/mampf/wiki/Dev-Container-Help#faq-i-dont-see-anything-when-clicking-on-a-port).
 
 ✨ Congratulations, you are now ready to change MaMpf code, see how it affects the app locally, and then commit the changes in a new branch to then create a Pull Request (PR).
 
