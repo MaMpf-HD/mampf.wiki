@@ -15,6 +15,16 @@ Note that you as a team member will probably not have to edit these files. In ca
   - You might find [this page about GitHub Codespaces logs](https://docs.github.com/en/codespaces/troubleshooting/github-codespaces-logs) helpful.
 
 
+## FAQ: I get permission denied errors
+
+Usually, permissions for the files of the MaMpf repo should be correctly set. If not, try to run the following command in the Dev Container:
+
+```
+cd /workspaces/mampf/
+sudo chown -R mampf ./
+```
+
+
 ## FAQ: After starting the codespace, the `postCreateCommand` runs, but at the end it looks like it hangs
 
 <img width="3156" src="https://github.com/user-attachments/assets/d89e61e9-43ba-4709-9012-d6104620d8b7" />
