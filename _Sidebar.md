@@ -5,6 +5,10 @@
 - [**GitHub**](GitHub‐related)
 - [**How to find your way around**](How-to-find-your-way-around)
 
+### Advanced
+
+- [Vite](Vite)
+
 ### Archive / Outdated
 - [Installation & Setup](Installation-&-Setup)
 - [Docker](Docker)
