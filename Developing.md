@@ -18,6 +18,9 @@ Also keep in mind that especially when you've started the MaMpf App for the firs
 
 ✨ Congratulations, you are now ready to change MaMpf code, see how it affects the app locally, and then commit the changes in a new branch to then create a Pull Request (PR).
 
+### Default user
+
+In our dummy developer database, use the following users with the password `dockermampf`: `student1@mampf.edu`, until `student4@mampf.edu`, `teacher@mampf.edu` and `admin@mampf.edu`.
 
 ## Debugging
 
