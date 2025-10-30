@@ -1,0 +1,1 @@
+We employ the great [**Vite Ruby**](https://vite-ruby.netlify.app/), which brings the frontend build tool [Vite](https://vite.dev/) to Ruby. <sub>Previously, we used the now sunsetted [webpacker](https://github.com/rails/webpacker) ([webpack](https://webpack.js.org/), without the *er* at the end, is still active though).</sub>
