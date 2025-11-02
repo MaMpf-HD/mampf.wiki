@@ -5,7 +5,7 @@ We employ the great [**Vite Ruby**](https://vite-ruby.netlify.app/), which bring
 
 ### Vite inside in Dev Containers
 
-- The MaMpf app is started inside the `app` container. Inside this container, a Vite Dev server runs on another port, see `run.sh`, which serves assets on the fly.<br>`RAILS_ENV=development NODE_ENV=development`.
+- The MaMpf app is started inside the `app` container. Inside this container, a Vite Dev server runs on another port and serves assets on the fly.<br>`RAILS_ENV=development NODE_ENV=development`.
 - RSpec tests also run inside the development MaMpf `app` container, where the Vite Dev server is running on another port. <sub>Reusing the Vite Dev server for serving assets for RSpec tests is just convenient and has no known downside expect for having to start the MaMpf `app` container to correctly run through the tests. However, it saves us from yet another Dockerfile with Node.js installed.</sub><br>`RAILS_ENV=test NODE_ENV=development`.
 - e2e tests (Cypress, Playwright) need a whole MaMpf UI that we start inside a separate `app-test` container, which spins up its own Vite e2e Test server. It will serve assets from another temporary Vite folder.<br>`RAILS_ENV=test NODE_ENV=test-e2e`.
 
