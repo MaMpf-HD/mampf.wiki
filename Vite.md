@@ -1,11 +1,23 @@
-We employ the great [**Vite Ruby**](https://vite-ruby.netlify.app/), which brings the frontend build tool [Vite](https://vite.dev/) to Ruby. <sub>Previously, we used the now sunsetted [webpacker](https://github.com/rails/webpacker) ([webpack](https://webpack.js.org/), without the *er* at the end, is still active though).</sub>
-
-## Vite inside Docker Containers
-
 > [!warning]
 > This site is currently under construction.
 
-We use it as follows:
+We employ the great [**Vite Ruby**](https://vite-ruby.netlify.app/), which brings the frontend build tool [Vite](https://vite.dev/) to Ruby. <sub>Previously, we used the now sunsetted [webpacker](https://github.com/rails/webpacker) ([webpack](https://webpack.js.org/), without the *er* at the end, is still active though).</sub>
+
+### Vite inside in Dev Containers
+
+- Vite Dev server started in `run.sh` together with MaMpf entrypoint (`run.sh`). `RAILS_ENV=development NODE_ENV=development`.
+- RSpec tests are run inside the development MaMpf app container, where the Vite Dev server is also running on another port. Reusing the Vite Dev server for serving assets for RSpec tests is just convenient and has no known downside. `RAILS_ENV=test NODE_ENV=development`.
+- e2e tests (Cypress, Playwright) also need a whole MaMpf UI that we start inside a separate container, which spins up its own Vite e2e Test server. It will serve assets from another temporary Vite folder. `RAILS_ENV=test NODE_ENV=test`.
+
+
+### Vite in CI/CD & Production
+
+TODO
+
+---
+
+
+OLD TEXT:
 
 - MaMpf App Development Container. In this container, we also run local RSpec unit tests via `RUBY_ENV=test` and talking to the `test` database in the db container. But these tests just execute `rspec` and don't actually need the MaMpf UI. We just let them run in this container, such that integration with Ruby LSP works.
 - MaMpf App Test Container.
