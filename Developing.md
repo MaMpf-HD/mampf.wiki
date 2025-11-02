@@ -27,6 +27,8 @@ Debugging is essential to understand the control flow and to quickly fix errors.
 
 We use [RSpec](https://rspec.info/) to unit-test our Ruby on Rails backend. Navigate to a model test in the `spec/models` folder. Click on the "Play button" next to the test definitions to run the respective test. Learn more about running and debugging tests in the [VSCode docs](https://code.visualstudio.com/docs/debugtest/testing#_run-and-debug-tests). Note that we also run through all unit tests in GitHub Actions when you make a pull request.
 
+For all tests to run through correctly, you will have to start up the MaMpf app first. This is because the we also spin up the Vite server inside the `app` container.
+
 ## Testing (integration tests)
 
 While unit tests are fine, we also want to test our app from a user's point of view, i.e. in the browser. There we make sure that certain scenarios don't fail, e.g. logging in as a user, registering to a lecture etc. We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
