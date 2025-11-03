@@ -12,7 +12,7 @@ We employ the great [**Vite Ruby**](https://vite-ruby.netlify.app/), which bring
 
 ### Vite in CI/CD & Staging/Production
 
-Inside CI/CD, in any staging environment (experimental, next) & in production, we don't use Vite at all during runtime. Instead, we pre-compile the static assets there (which of course makes use of Vite, but only once during "compile-time").
+Inside CI/CD, in any staging environment (experimental, next) & in production, we don't use Vite at all during runtime [for more reliable testing](https://vite-ruby.netlify.app/guide/development.html#integration-tests-in-the-ci-%E2%9C%85). Instead, we pre-compile the static assets there (which of course makes use of Vite, but only once during "compile-time").
 
 - RSpec tests are run inside the `app-test` container. No Vite server is running here, see `DISABLE_VITE_IN_CI=true`.<br>`RAILS_ENV=test` (`NODE_ENV` does not matter here).
 
