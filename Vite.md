@@ -14,19 +14,6 @@ We employ the great [**Vite Ruby**](https://vite-ruby.netlify.app/), which bring
 
 Inside CI/CD, in any staging environment (experimental, next) & in production, we don't use Vite at all during runtime [for more reliable testing](https://vite-ruby.netlify.app/guide/development.html#integration-tests-in-the-ci-%E2%9C%85). Instead, we pre-compile the static assets there (which of course makes use of Vite, but only once during "compile-time").
 
-- RSpec tests are run inside the `app-test` container. No Vite server is running here, see `DISABLE_VITE_IN_CI=true`.<br>`RAILS_ENV=test` (`NODE_ENV` does not matter here).
-
-
----
-
-
-OLD TEXT:
-
-- MaMpf App Development Container. In this container, we also run local RSpec unit tests via `RUBY_ENV=test` and talking to the `test` database in the db container. But these tests just execute `rspec` and don't actually need the MaMpf UI. We just let them run in this container, such that integration with Ruby LSP works.
-- MaMpf App Test Container.
-  - Cypress needs to interact with the whole MaMpf app, including its UI. But here we want to interact with an empty database, which is why we run this app in a separate container that also uses the `test` db from the db container.
-  - Started automatically in the Dev Container setup with `RAILS_ENV=test` 
-  - Vite Test Server starts inside this container automatically. It serves assets from a special folder, but *not* precompiled assets.
-  - Reused in CI/CD?
-
-
+- RSpec tests are run inside the `app-test` container. No Vite server is running here, as we override the entrypoint of the `app-test` container to the empty string via `--entrypoint=""`.
+- e2e integration tests (Cypress, Playwright) are also run inside the `app-test` container. The entrypoint is overwritten to contain `DISABLE_VITE_IN_CI=true`, but it still executes the usual `init-and-run.sh` file.
+`RAILS_ENV=test` (`NODE_ENV` does not matter here).
