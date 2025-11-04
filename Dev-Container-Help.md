@@ -60,3 +60,8 @@ LINE 10:  WHERE a.attrelid = '"media"'::regclass
 if you haven't seeded the MaMpf database before starting the app. To do so, just run the "Seed MaMpf Database" Task.
 
 
+## FAQ: bundler waiting for another process to let go of lock
+
+When you get this error upon starting the MaMpf app, look into the logs of the `app-test` container. It is probably booting up and therefore locks the `Gemfile.lock` while installing the dependencies. Just wait a handful of seconds and try again.
+
+
