@@ -72,3 +72,7 @@ if you haven't seeded the MaMpf database before starting the app. To do so, just
 When you get this error upon starting the MaMpf app, look into the logs of the `app-test` container. It is probably booting up and therefore locks the `Gemfile.lock` while installing the dependencies. Just wait a handful of seconds and try again.
 
 
+## FAQ: I see a "Welcome to OpenResty" screen on localhost
+
+Look into the nginx container logs. Restart the container and it should work.
+
