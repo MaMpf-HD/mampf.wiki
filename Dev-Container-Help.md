@@ -1,8 +1,11 @@
 <sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
 
-This is a "frequently asked questions"-style list for many different scenarios. If you can't find your problem neither here, nor on the Internet, reach out to the core developer team for help. Please provide a logfile or at least the specific error message you encounter, otherwise we cannot assist you.
-
-Before reporting an error, try to restart VSCode and then to also rebuild the Dev Container.
+This is a "frequently asked questions"-style list for many different scenarios. Before reporting an error to the MaMpf core developer team:
+- Search for your error in this FAQ list.
+- Search for your error on the Internet.
+- Try to restart VSCode (via the `Reload Window` command).
+- If the error persists, try to rebuild the Dev Container.
+- If nothing helped, reach out for help. Please provide a logfile or at least the specific error message you encounter, otherwise we cannot assist you.
 
 
 ## FAQ: I get errors upon building my Dev Container
