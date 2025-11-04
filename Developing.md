@@ -6,8 +6,7 @@ _This wiki page assumes that you have a working Dev Container as discussed in th
 
 Once your Dev Container is built, you have a working environment. You can freely use git and even the [GitHub CLI](https://cli.github.com/) `gh`. Switch to any branches you want, no need to rebuild the container (even if a VSCode prompt asks you to because it "detected changes").
 
-Only when you want to rebuild your container you have to be on a branch that has a valid Dev Container setup. Once built, do anything you want in your environment.
-
+Only when you want to _rebuild_ your container (hopefully not that often since it takes some time), you have to be on a branch that has a valid Dev Container setup. Once built, do anything you want in your environment. Except for one thing: don't stop or restart the MaMpf app container itself as this is the principal Dev Container. If you stop it, you have to reconnect again (e.g. restart VSCode, or maybe you even have to rebuild the container in this case).
 
 ## Starting the MaMpf app
 
