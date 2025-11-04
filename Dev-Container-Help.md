@@ -2,6 +2,9 @@
 
 This is a "frequently asked questions"-style list for many different scenarios. If you can't find your problem neither here, nor on the Internet, reach out to the core developer team for help. Please provide a logfile or at least the specific error message you encounter, otherwise we cannot assist you.
 
+Before reporting an error, try to restart VSCode and then to also rebuild the Dev Container.
+
+
 ## FAQ: I get errors upon building my Dev Container
 
 Even though the whole environment is dockerized, there can always occur some errors. Don't panic. You have to investigate what the error is and react accordingly. Whenever something is wrong with the Dev Container configuration itself, luckily, there will be a **recovery container** created for you. This is such that you can edit config files, fix them, and then rebuild the container.
