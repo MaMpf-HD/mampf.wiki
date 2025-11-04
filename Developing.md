@@ -8,6 +8,7 @@ Once your Dev Container is built, you have a working environment. You can freely
 
 Only when you want to _rebuild_ your container (hopefully not that often since it takes some time), you have to be on a branch that has a valid Dev Container setup. Once built, do anything you want in your environment. Except for one thing: don't stop or restart the MaMpf app container itself as this is the principal Dev Container. If you stop it, you have to reconnect again (e.g. restart VSCode, or maybe you even have to rebuild the container in this case).
 
+
 ## Starting the MaMpf app
 
 The Dev Container is started inside the main container where the MaMpf Rails app itself can be run. There are also other containers, e.g. a database container and an nginx container, but they should have already been started for you. To check this, go to the Containers pane.
