@@ -74,5 +74,5 @@ When you get this error upon starting the MaMpf app, look into the logs of the `
 
 ## FAQ: I see a "Welcome to OpenResty" screen on localhost
 
-Look into the nginx container logs. Restart the container and it should work.
+Look into the nginx container logs. Restart the nginx container and it should work.
 
