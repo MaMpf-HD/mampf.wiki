@@ -46,3 +46,17 @@ We use an extension that lets us configure VSCode tasks with `just`. Sometimes, 
 For some ports you have to start something in order to see something in the browser. This should be marked in the port label, e.g. `MaMpf App (needs manual start)`. In this case, use the `Run Task` command to start the respective app.
 
 <img width="1419" src="https://github.com/user-attachments/assets/94f48b2e-fc33-4b77-ae2f-8e09552f7f05" />
+
+
+## FAQ: I get `PG::UndefinedTable` errors (`relation "media" does not exist`)
+
+You get this error:
+
+```sh
+ActiveRecord::StatementInvalid: PG::UndefinedTable: ERROR:  relation "media" does not exist
+LINE 10:  WHERE a.attrelid = '"media"'::regclass
+```
+
+if you haven't seeded the MaMpf database before starting the app. To do so, just run the "Seed MaMpf Database" Task.
+
+
