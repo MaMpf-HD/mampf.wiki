@@ -1,5 +1,6 @@
 <sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
 
+This is a "frequently asked questions"-style list for many different scenarios. If you can't find your problem neither here, nor on the Internet, reach out to the core developer team for help and provide a logfile or at least the specific error message you encounter.
 
 ## FAQ: I get errors upon building my Dev Container
 
