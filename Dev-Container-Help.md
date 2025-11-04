@@ -76,3 +76,13 @@ When you get this error upon starting the MaMpf app, look into the logs of the `
 
 Look into the nginx container logs. Restart the nginx container and it should work.
 
+
+## FAQ: Ruby LSP cannot start, stack level too deep
+
+If you see this error inside the Ruby LSP extension pane
+
+```
+(mampf) /usr/local/lib/ruby/3.4.0/pathname.rb:51:in 'Pathname#chop_basename': stack level too deep (SystemStackError)
+```
+
+it's probably related to [this issue](https://github.com/Shopify/ruby-lsp/issues/3730).
