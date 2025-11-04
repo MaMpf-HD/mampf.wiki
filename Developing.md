@@ -2,6 +2,13 @@ _This wiki page assumes that you have a working Dev Container as discussed in th
 
 <sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
 
+## Working in a Dev Container
+
+Once your Dev Container is built, you have a working environment. You can freely use git and even the [GitHub CLI](https://cli.github.com/) `gh`. Switch to any branches you want, no need to rebuild the container (even if a VSCode prompt asks you because it "detected changes").
+
+Only when you want to rebuild your container you have to be on a branch that has a valid Dev Container setup. Once built, do anything you want in your environment.
+
+
 ## Starting the MaMpf app
 
 The Dev Container is started inside the main container where the MaMpf Rails app itself can be run. There are also other containers, e.g. a database container and an nginx container, but they should have already been started for you. To check this, go to the Containers pane.
