@@ -85,4 +85,4 @@ If you see this error inside the Ruby LSP extension pane
 (mampf) /usr/local/lib/ruby/3.4.0/pathname.rb:51:in 'Pathname#chop_basename': stack level too deep (SystemStackError)
 ```
 
-it's probably related to [this issue](https://github.com/Shopify/ruby-lsp/issues/3730).
+it's probably related to [this issue](https://github.com/Shopify/ruby-lsp/issues/3730). Simply execute `rm -rf .ruby-lsp/` and restart the Ruby LSP server and it should work fine.
