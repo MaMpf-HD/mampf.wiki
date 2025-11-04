@@ -81,7 +81,7 @@ Look into the nginx container logs. Restart the nginx container and it should wo
 
 If you see this error inside the Ruby LSP extension pane
 
-```
+```sh
 (mampf) /usr/local/lib/ruby/3.4.0/pathname.rb:51:in 'Pathname#chop_basename': stack level too deep (SystemStackError)
 ```
 
