@@ -49,6 +49,9 @@ Cypress has some downsides which is why we are currently migrating to [**Playwri
 
 - The Playwright VSCode extension is automatically installed for you. With it, you should be able to easily run any test by clicking on the play button next to it. See more about how to use it [in the great Playwright docs](https://playwright.dev/docs/getting-started-vscode).
 - In the test pane, you get a Playwright section where you can select different options:
+
+  <img height="400px" src="https://github.com/user-attachments/assets/36a465b9-62de-4eba-ac6c-2919db5de25b">
+
   - No options. If you just want to run through the test and see if they still work, don't activate any option. This will result in the fastest test runs. Tests will run in a headless Chromium browser.
   - Show [**trace viewer**](https://playwright.dev/docs/trace-viewer-intro). This is probably the checkbox that you should have activated most of the time. It will open a local server (browser should open automatically) that allows you to replay any test. It is however only a _trace_ of the test, i.e. it is static and you cannot interact with the page in any way (it's a static capture of the DOM).
   - Show browser. This will launch a real (non-headless, i.e. headful) Chromium browser and replays the tests there. This is especially useful for multiple things:
