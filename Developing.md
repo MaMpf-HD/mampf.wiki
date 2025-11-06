@@ -38,9 +38,23 @@ For all tests to run through correctly, you will have to start up the MaMpf app 
 
 ## Testing (integration tests)
 
-While unit tests are fine, we also want to test our app from a user's point of view, i.e. in the browser. There we make sure that certain scenarios don't fail, e.g. logging in as a user, registering to a lecture etc. We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
+While unit tests are very important, we also want to test our app from a user's point of view, i.e. in the browser. There we make sure that certain scenarios don't fail, e.g. logging in as a user, registering to a lecture etc.
+
+We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
 
 > [!warning]
-> Admittedly, my proposed solution for Cypress inside Dev Containers is very ugly. Cypress talks to an X11 server which is shown via xpra in your browser. The Cypress window is therefore a bit blurry and also very sluggish to handle. A new solution is in development behind the scenes, using [Playwright](https://playwright.dev/) instead of Cypress. For now, this setup is just for the case where we have to debug a failing CI test locally. Don't write new Cypress tests for the time being.
+> Playwright is only available as of [PR #911](https://github.com/MaMpf-HD/mampf/pull/911). If you're here to try out Dev Containers, skip the rest of this section for now.
 
+Cypress has some downsides which is why we are currently migrating to [**Playwright**](https://playwright.dev/) e2e tests. These should be the new default when you write new tests. Find the test files in the `e2e/` folder. Playwright comes with a [wide range of tooling](https://playwright.dev/docs/best-practices#use-playwrights-tooling) that you can use (please read their docs, they are very comprehensive and they have lots of nice tutorials):
 
+- The Playwright VSCode extension is automatically installed for you. With it, you should be able to easily run any test by clicking on the play button next to it. See more about how to use it [in the great Playwright docs](https://playwright.dev/docs/getting-started-vscode).
+- In the test pane, you get a Playwright section where you can select different options:
+  - No options. If you just want to run through the test and see if they still work, don't activate any option. This will result in the fastest test runs. Tests will run in a headless Chromium browser.
+  - Show [**trace viewer**](https://playwright.dev/docs/trace-viewer-intro). This is probably the checkbox that you should have activated most of the time. It will open a local server (browser should open automatically) that allows you to replay any test. It is however only a _trace_ of the test, i.e. it is static and you cannot interact with the page in any way (it's a static capture of the DOM).
+  - Show browser. This will launch a real (non-headless, i.e. headful) Chromium browser and replays the tests there. This is especially useful for multiple things:
+    - Interact with the site after the test is finished.
+    - Debug your tests, see also [the docs](https://playwright.dev/docs/getting-started-vscode#debugging-your-tests).
+    - Recording tests by clicking on elements in the browser, see also [the docs](https://playwright.dev/docs/getting-started-vscode#generating-tests-with-codegen). This is just mindblowing to me. You can even write a little code, then start recording at your cursor position.
+  
+    The only downside is that Playwright needs to launch a real browser that they can control. So you have to install any VNC viewer, e.g. [RealVNC](https://www.realvnc.com/en/connect/download/viewer/), and connect to `localhost:5933`. You should see a simple Desktop environment (a bar on the bottom of the page). Whenever you start a Playwright test, you should see the browser opening here. Currently, the browser closes immediately after the test is run. This is probably a bug, see [my comment here](https://github.com/microsoft/playwright/issues/27046#issuecomment-3493081155).
+  - On top of all of this, Playwright also offers its custom [UI Mode](https://playwright.dev/docs/test-ui-mode). Start it with the respective VSCode task (or via `just playwright-ui` in the terminal). This will launch a server (browser should open automatically) where you can start different tests. In my opinion, you don't need this mode since you can easily run the tests via the VSCode extension and see the trace via the `Show trace viewer` checkbox. Still nice to know it exists and it could be handy on a second monitor.
