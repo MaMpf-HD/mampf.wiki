@@ -86,3 +86,9 @@ If you see this error inside the Ruby LSP extension pane
 ```
 
 it's probably related to [this issue](https://github.com/Shopify/ruby-lsp/issues/3730). Simply execute `rm -rf .ruby-lsp/` and restart the Ruby LSP server and it should work fine.
+
+
+## FAQ: I can't connect to the VNC (to see the Playwright browser), the connection was refused
+
+Sometimes the port is not correctly forwarded by VSCode, even though the port is shown as forwarded in the ports pane. Try to fix this by opening the ports pane in VSCode (use the command: `Ports: Focus on Ports View`). Then remove the port responsible for VNC, i.e. `5933` (at the time of writing). Right after that, add it back in manually. Your VNC should now be able to connect to `localhost:5933`.
+
