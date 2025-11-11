@@ -2,6 +2,9 @@ _This wiki page assumes that you have a working Dev Container as discussed in th
 
 <sub>As usual, by "command" we refer to a command in the VSCode [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).</sub>
 
+> [!tip]
+> If you have problems with the setup, refer to the [Dev Container Help](Dev-Container-Help) section.
+
 ## Working in a Dev Container
 
 Once your Dev Container is built, you have a working environment. You can freely use git and even the [GitHub CLI](https://cli.github.com/) `gh`. Switch to any branches you want, no need to rebuild the container (even if a VSCode prompt asks you to because it "detected changes").
