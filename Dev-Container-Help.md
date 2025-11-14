@@ -43,11 +43,6 @@ Note that you can always rerun the boot script again, it is idempotent: `.devcon
 <img width="400" src="https://github.com/user-attachments/assets/685966f2-6242-429f-8e2a-cd7b310f90bd" />
 
 
-## FAQ: I don't see any MaMpf-related VSCode Tasks
-
-We use an extension that lets us configure VSCode tasks with `just`. Sometimes, it doesn't automatically detect the available tasks in the workspace. To let it find them, use the command `Run Task`, then: `vscode-just: Run default recipe`. Afterwards, when you use the command `Run Task` again, it should show MaMpf-related tasks that we specified in `.vscode/tasks.json`.
-
-
 ## FAQ: I don't see anything when clicking on a port
 
 For some ports you have to start something in order to see something in the browser. This should be marked in the port label, e.g. `MaMpf App (needs manual start)`. In this case, use the `Run Task` command to start the respective app.
