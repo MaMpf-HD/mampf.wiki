@@ -62,6 +62,15 @@ LINE 10:  WHERE a.attrelid = '"media"'::regclass
 if you haven't seeded the MaMpf database before starting the app. To do so, just run the "Seed MaMpf Database" Task.
 
 
+## FAQ: When I try to start the MaMpf app, I get a "socket already in use" error for a port like 3000 or 3145
+
+This is probably due to a left-over stale MaMpf instance you have running somewhere in the background. During startup, we try to kill processes that occupy our ports, but sometimes this doesn't work.
+
+To fix this, go to the VSCode Ports pane. There, you will see the running processes. In my case, I still had a running puma process on port 3000 since I didn't stop the task properly before deconnecting from the workspace.
+
+To fix this, run a `ps aux | grep puma` to find the puma process. Note down its process id (pid) and kill it with `kill <pid>`. If it still shows up in the `ps aux` list, force-kill the process via `kill -9 <pid>`.
+
+
 ## FAQ: bundler waiting for another process to let go of lock
 
 When you get this error upon starting the MaMpf app, look into the logs of the `app-test` container. It is probably booting up and therefore locks the `Gemfile.lock` while installing the dependencies. Just wait a handful of seconds and try again.
