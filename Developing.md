@@ -45,9 +45,6 @@ While unit tests are very important, we also want to test our app from a user's 
 
 We use [Cypress](https://www.cypress.io/#create) for these integration tests. Access it on the respective port to run through the tests. We also run through all integration tests in GitHub Actions when you make a pull request.
 
-> [!warning]
-> Playwright is only available as of [PR #911](https://github.com/MaMpf-HD/mampf/pull/911). If you're here to try out Dev Containers, skip the rest of this section for now.
-
 Cypress has some downsides which is why we are currently migrating to [**Playwright**](https://playwright.dev/) e2e tests. These should be the new default when you write new tests. Find the test files in the `e2e/` folder. Playwright comes with a [wide range of tooling](https://playwright.dev/docs/best-practices#use-playwrights-tooling) that you can use (please read their docs, they are very comprehensive and they have lots of nice tutorials):
 
 - The Playwright VSCode extension is automatically installed for you. With it, you should be able to easily run any test by clicking on the play button next to it. See more about how to use it [in the great Playwright docs](https://playwright.dev/docs/getting-started-vscode).
