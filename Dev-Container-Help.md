@@ -96,3 +96,11 @@ it's probably related to [this issue](https://github.com/Shopify/ruby-lsp/issues
 
 Sometimes the port is not correctly forwarded by VSCode, even though the port is shown as forwarded in the ports pane. Try to fix this by opening the ports pane in VSCode (use the command: `Ports: Focus on Ports View`). Then remove the port responsible for VNC, i.e. `5933` (at the time of writing). Right after that, add it back in manually. Your VNC should now be able to connect to `localhost:5933`.
 
+
+## FAQ: I don't see any Playwright tests in the test explorer
+
+Just click on the `Refresh Tests` button and it should work.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e28ef0a6-ba0d-40a4-a127-dc64c9d2895e" />
+
+
