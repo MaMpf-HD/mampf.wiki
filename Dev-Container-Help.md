@@ -106,3 +106,6 @@ Just click on the `Refresh Tests` button and it should work.
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e28ef0a6-ba0d-40a4-a127-dc64c9d2895e" />
 
 
+## FAQ: Playwright tests suddenly don't work anymore
+
+You may also see weird messages from Vite, e.g. that a `chunk.js` can be correctly imported. To find out what is happening, look into the logs of the `app-test` container. Restart this container and it should hopefully work again.
