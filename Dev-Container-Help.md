@@ -70,6 +70,8 @@ To fix this, go to the VSCode Ports pane. There, you will see the running proces
 
 To fix this, run a `ps aux | grep puma` to find the puma process. Note down its process id (pid) and kill it with `kill <pid>`. If it still shows up in the `ps aux` list, force-kill the process via `kill -9 <pid>`.
 
+You might also find this command helpful: `lsof -i :3036`, where in this example we check which process is blocking port `3036`.
+
 
 ## FAQ: bundler waiting for another process to let go of lock
 
