@@ -109,3 +109,7 @@ Just click on the `Refresh Tests` button and it should work.
 ## FAQ: Playwright tests suddenly don't work anymore
 
 You may also see weird messages from Vite, e.g. that a `chunk.js` could not be correctly resolved. To find out what is happening, look into the logs of the `app-test` container. Restart this container and it should hopefully work again.
+
+## FAQ: Low diskspace on GitHub Codespaces
+
+Clean up with `docker system prune -a -f --volumes`. In my case, this gave me back almost 20GB (!). See also [here](https://stackoverflow.com/questions/30604846/docker-complains-about-no-space-left-on-device-how-to-clean-up#comment123188930_45366763).
