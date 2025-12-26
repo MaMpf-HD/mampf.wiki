@@ -113,3 +113,13 @@ You may also see weird messages from Vite, e.g. that a `chunk.js` could not be c
 ## FAQ: Low diskspace on GitHub Codespaces
 
 Clean up with `docker system prune -a -f --volumes`. In my case, this gave me back almost 20GB (!). See also [here](https://stackoverflow.com/questions/30604846/docker-complains-about-no-space-left-on-device-how-to-clean-up#comment123188930_45366763).
+
+## FAQ: Docker client version is too new
+
+I get this error when I try to execute any docker command in GitHub Codespaces right now, e.g. `docker ps`:
+
+```
+Error response from daemon: client version 1.52 is too new. Maximum supported API version is 1.43
+```
+
+To be able to make it work in the terminal, just do `export DOCKER_API_VERSION=1.43`. I don't know where this error really comes from. Due to this, no containers are shown in VSCode with the same error. But at least the terminal works for now. If you have a better fix, let us know.
