@@ -129,5 +129,5 @@ To be able to make it work in the terminal, just do `export DOCKER_API_VERSION=1
 See [this comment](https://github.com/microsoft/WSL/issues/4699#issuecomment-627133168) to compact an overly large `ext4.vhdx` file. You can probably easily find the path to this file via [TreeSize](https://www.jam-software.com/treesize). For me, it's here:
 
 ```
-C:\Users\username\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_somehash\LocalState\ext4.vhdx`
+C:\Users\username\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_somehash\LocalState\ext4.vhdx
 ```
