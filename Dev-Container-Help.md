@@ -123,3 +123,7 @@ Error response from daemon: client version 1.52 is too new. Maximum supported AP
 ```
 
 To be able to make it work in the terminal, just do `export DOCKER_API_VERSION=1.43`. I don't know where this error really comes from. Due to this, no containers are shown in VSCode with the same error. But at least the terminal works for now. If you have a better fix, let us know.
+
+## FAQ: WSL is taking up too much space
+
+See [this comment](https://github.com/microsoft/WSL/issues/4699#issuecomment-627133168) to compact an overly large `ext4.vhdx` file. You can probably easily find the path to this file via [TreeSize](https://www.jam-software.com/treesize).
